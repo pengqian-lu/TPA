@@ -1,0 +1,44 @@
+# Byte-compiled / cached Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Backups / editor swap files
+*.bk
+*.bak
+*~
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Virtualenvs / Jupyter
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local-only artifacts not shipped in the public release
+code/logs/
+code/results/*.db
+code/qwen3_outputs/results/*.db

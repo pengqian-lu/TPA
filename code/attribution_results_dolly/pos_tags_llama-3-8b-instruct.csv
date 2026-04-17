@@ -1,0 +1,4079 @@
+source_id,split,token_index,token_str,pos_tag
+1,test,0, on,ADP
+1,test,1, the,DET
+1,test,2, track,NOUN
+1,test,3, listing,NOUN
+1,test,4, provided,VERB
+1,test,5,",",PUNCT
+1,test,6, the,DET
+1,test,7, songs,NOUN
+1,test,8, from,ADP
+1,test,9, The,DET
+1,test,10, Story,PROPN
+1,test,11, of,ADP
+1,test,12, June,PROPN
+1,test,13, that,PRON
+1,test,14, don,AUX
+1,test,15,'t,PART
+1,test,16, have,VERB
+1,test,17, Chinese,ADJ
+1,test,18, names,NOUN
+1,test,19, are,AUX
+1,test,20,:\n\n,SPACE
+1,test,21,*,PUNCT
+1,test,22, Hey,INTJ
+1,test,23, June,PROPN
+1,test,24,\n,SPACE
+1,test,25,*,PUNCT
+1,test,26, Y,PROPN
+1,test,27,3,PROPN
+1,test,28,\n,SPACE
+1,test,29,*,PUNCT
+1,test,30, Get,VERB
+1,test,31, Away,ADV
+1,test,32, with,ADP
+1,test,33, Mir,PROPN
+1,test,34,iam,PROPN
+1,test,35, Ye,PROPN
+1,test,36,ung,PROPN
+2,test,0, on,ADP
+2,test,1, the,DET
+2,test,2, provided,VERB
+2,test,3, list,NOUN
+2,test,4,",",PUNCT
+2,test,5, the,DET
+2,test,6, films,NOUN
+2,test,7, that,PRON
+2,test,8, came,VERB
+2,test,9, out,ADP
+2,test,10, after,ADP
+2,test,11, ,SPACE
+2,test,12,194,NUM
+2,test,13,8,NUM
+2,test,14, are,AUX
+2,test,15,:\n\n,SPACE
+2,test,16,*,PUNCT
+2,test,17, Secret,ADJ
+2,test,18, of,ADP
+2,test,19, the,DET
+2,test,20, Inc,PROPN
+2,test,21,as,PROPN
+2,test,22, (,PUNCT
+2,test,23,195,NUM
+2,test,24,4,NUM
+2,test,25,)\n,PUNCT
+2,test,26,*,PUNCT
+2,test,27, The,DET
+2,test,28, Rose,PROPN
+2,test,29, Tattoo,ADV
+2,test,30, (,PUNCT
+2,test,31,195,NUM
+2,test,32,5,NUM
+2,test,33,)\n,PUNCT
+2,test,34,*,PUNCT
+2,test,35, The,DET
+2,test,36, Bottom,PROPN
+2,test,37, of,ADP
+2,test,38, the,DET
+2,test,39, Bottle,PROPN
+2,test,40, (,PUNCT
+2,test,41,195,NUM
+2,test,42,6,NUM
+2,test,43,)\n,PUNCT
+2,test,44,*,PUNCT
+2,test,45, Law,NOUN
+2,test,46,man,NOUN
+2,test,47, (,PUNCT
+2,test,48,195,NUM
+2,test,49,9,NUM
+2,test,50, episode,NOUN
+2,test,51," """,PUNCT
+2,test,52,The,DET
+2,test,53, Outs,PROPN
+2,test,54,ider,PROPN
+2,test,55,""")",PUNCT
+3,test,0, on,ADP
+3,test,1, the,DET
+3,test,2, provided,VERB
+3,test,3, content,NOUN
+3,test,4,",",PUNCT
+3,test,5, here,ADV
+3,test,6, is,AUX
+3,test,7, the,DET
+3,test,8, list,NOUN
+3,test,9, of,ADP
+3,test,10, American,ADJ
+3,test,11, foods,NOUN
+3,test,12, related,VERB
+3,test,13, to,ADP
+3,test,14, breeds,NOUN
+3,test,15,:\n\n,SPACE
+3,test,16,*,PUNCT
+3,test,17, None,NOUN
+3,test,18,.,PUNCT
+3,test,19, The,DET
+3,test,20, provided,VERB
+3,test,21, content,NOUN
+3,test,22, does,AUX
+3,test,23, not,PART
+3,test,24, mention,VERB
+3,test,25, any,DET
+3,test,26, American,ADJ
+3,test,27, foods,NOUN
+3,test,28, related,VERB
+3,test,29, to,ADP
+3,test,30, breeds,NOUN
+3,test,31,.,PUNCT
+4,test,0, operation,NOUN
+4,test,1, was,AUX
+4,test,2, named,VERB
+4,test,3," """,PUNCT
+4,test,4,Operation,PROPN
+4,test,5, Aurora,PROPN
+4,test,6,"""",PUNCT
+4,test,7, by,ADP
+4,test,8, Dmit,PROPN
+4,test,9,ri,PROPN
+4,test,10, Al,PROPN
+4,test,11,per,PROPN
+4,test,12,ov,PROPN
+4,test,13,itch,PROPN
+4,test,14,",",PUNCT
+4,test,15, Vice,PROPN
+4,test,16, President,PROPN
+4,test,17, of,ADP
+4,test,18, Threat,PROPN
+4,test,19, Research,PROPN
+4,test,20, at,ADP
+4,test,21, cybersecurity,NOUN
+4,test,22, company,PROPN
+4,test,23, McA,PROPN
+4,test,24,fee,PROPN
+4,test,25,.,PUNCT
+5,test,0, to,ADP
+5,test,1, the,DET
+5,test,2, text,NOUN
+5,test,3,",",PUNCT
+5,test,4, the,DET
+5,test,5, inventor,NOUN
+5,test,6, of,ADP
+5,test,7, the,DET
+5,test,8, Rue,PROPN
+5,test,9,ben,PROPN
+5,test,10, sandwich,NOUN
+5,test,11, is,AUX
+5,test,12, Re,PROPN
+5,test,13,uben,PROPN
+5,test,14, Kul,PROPN
+5,test,15,ak,PROPN
+5,test,16,of,PROPN
+5,test,17,sky,PROPN
+5,test,18,",",PUNCT
+5,test,19, a,DET
+5,test,20, Lith,NOUN
+5,test,21,uan,NOUN
+5,test,22,ian,NOUN
+5,test,23,-born,VERB
+5,test,24, Jewish,ADJ
+5,test,25, gro,NOUN
+5,test,26,cer,NOUN
+5,test,27, residing,VERB
+5,test,28, in,ADP
+5,test,29, Omaha,PROPN
+5,test,30,",",PUNCT
+5,test,31, Nebraska,PROPN
+5,test,32,.,PUNCT
+6,test,0, length,NOUN
+6,test,1, of,ADP
+6,test,2, the,DET
+6,test,3, gun,NOUN
+6,test,4, barrel,NOUN
+6,test,5, produced,VERB
+6,test,6, by,ADP
+6,test,7, Philip,PROPN
+6,test,8, We,PROPN
+6,test,9,ble,PROPN
+6,test,10,y,PROPN
+6,test,11, &,CCONJ
+6,test,12, Son,PROPN
+6,test,13, of,ADP
+6,test,14, Birmingham,PROPN
+6,test,15, is,AUX
+6,test,16, ,SPACE
+6,test,17,2,NUM
+6,test,18,.,NUM
+6,test,19,5,NUM
+6,test,20, inches,NOUN
+6,test,21, (,PUNCT
+6,test,22,64,NUM
+6,test,23, mm,NUM
+6,test,24,).,PUNCT
+7,test,0, on,ADP
+7,test,1, the,DET
+7,test,2, provided,VERB
+7,test,3, content,NOUN
+7,test,4,",",PUNCT
+7,test,5, here,ADV
+7,test,6, are,AUX
+7,test,7, the,DET
+7,test,8, different,ADJ
+7,test,9, types,NOUN
+7,test,10, of,ADP
+7,test,11, bir,PROPN
+7,test,12,y,PROPN
+7,test,13,ani,PROPN
+7,test,14, mentioned,VERB
+7,test,15,:\n\n,SPACE
+7,test,16,1,X
+7,test,17,.,PUNCT
+7,test,18, Amb,PROPN
+7,test,19,ur,PROPN
+7,test,20,/V,SYM
+7,test,21,ani,PROPN
+7,test,22,y,PROPN
+7,test,23,amb,PROPN
+7,test,24,adi,PROPN
+7,test,25, bir,NOUN
+7,test,26,y,NOUN
+7,test,27,ani,NOUN
+7,test,28,\n,SPACE
+7,test,29,2,NUM
+7,test,30,.,PUNCT
+7,test,31, Beef,PROPN
+7,test,32,/K,SYM
+7,test,33,aly,PROPN
+7,test,34,ani,PROPN
+7,test,35, bir,NOUN
+7,test,36,y,NOUN
+7,test,37,ani,NOUN
+7,test,38,\n,SPACE
+7,test,39,3,NUM
+7,test,40,.,PUNCT
+7,test,41, B,PROPN
+7,test,42,hat,PROPN
+7,test,43,k,PROPN
+7,test,44,ali,PROPN
+7,test,45,/,SYM
+7,test,46,Nav,PROPN
+7,test,47,ay,PROPN
+7,test,48,athi,PROPN
+7,test,49, bir,NOUN
+7,test,50,y,NOUN
+7,test,51,ani,NOUN
+7,test,52,\n,SPACE
+7,test,53,4,NUM
+7,test,54,.,PUNCT
+7,test,55, Boh,PROPN
+7,test,56,ri,PROPN
+7,test,57, bir,PROPN
+7,test,58,y,PROPN
+7,test,59,ani,PROPN
+7,test,60,\n,SPACE
+7,test,61,5,NUM
+7,test,62,.,PUNCT
+7,test,63, Ch,PROPN
+7,test,64,ett,PROPN
+7,test,65,in,PROPN
+7,test,66,ad,PROPN
+7,test,67, bir,PROPN
+7,test,68,y,PROPN
+7,test,69,ani,PROPN
+7,test,70,\n,SPACE
+7,test,71,6,NUM
+7,test,72,.,PUNCT
+7,test,73, Deg,PROPN
+7,test,74,h,PROPN
+7,test,75, bir,PROPN
+7,test,76,y,PROPN
+7,test,77,ani,PROPN
+7,test,78,\n,SPACE
+7,test,79,7,NUM
+7,test,80,.,PUNCT
+7,test,81, Delhi,PROPN
+7,test,82, bir,NOUN
+7,test,83,y,NOUN
+7,test,84,ani,NOUN
+7,test,85,\n,SPACE
+7,test,86,8,NUM
+7,test,87,.,PUNCT
+7,test,88, Dh,PROPN
+7,test,89,ak,PROPN
+7,test,90,ai,PROPN
+7,test,91,ya,PROPN
+7,test,92, bir,NOUN
+7,test,93,y,NOUN
+7,test,94,ani,NOUN
+7,test,95,\n,SPACE
+7,test,96,9,NUM
+7,test,97,.,PUNCT
+7,test,98, D,PROPN
+7,test,99,ind,PROPN
+7,test,100,ig,PROPN
+7,test,101,ul,PROPN
+7,test,102, bir,PROPN
+7,test,103,y,PROPN
+7,test,104,ani,PROPN
+7,test,105,\n,SPACE
+7,test,106,10,NUM
+7,test,107,.,PUNCT
+7,test,108, Donne,PROPN
+7,test,109, bir,PROPN
+7,test,110,y,PROPN
+7,test,111,ani,PROPN
+7,test,112,\n,SPACE
+7,test,113,11,NUM
+7,test,114,.,PUNCT
+7,test,115, Hy,NOUN
+7,test,116,der,NOUN
+7,test,117,ab,NOUN
+7,test,118,adi,NOUN
+7,test,119, bir,NOUN
+7,test,120,y,NOUN
+7,test,121,ani,NOUN
+7,test,122,\n,SPACE
+7,test,123,12,NUM
+7,test,124,.,PUNCT
+7,test,125, M,PROPN
+7,test,126,emon,PROPN
+7,test,127,i,PROPN
+7,test,128,/K,SYM
+7,test,129,utch,PROPN
+7,test,130,i,PROPN
+7,test,131, bir,NOUN
+7,test,132,y,NOUN
+7,test,133,ani,NOUN
+7,test,134,\n,SPACE
+7,test,135,13,NUM
+7,test,136,.,PUNCT
+7,test,137, K,PROPN
+7,test,138,aly,PROPN
+7,test,139,ani,PROPN
+7,test,140, bir,NOUN
+7,test,141,y,NOUN
+7,test,142,ani,NOUN
+7,test,143,\n,SPACE
+7,test,144,14,NUM
+7,test,145,.,PUNCT
+7,test,146, Kolkata,PROPN
+7,test,147, bir,X
+7,test,148,y,X
+7,test,149,ani,X
+7,test,150,\n,SPACE
+7,test,151,15,NUM
+7,test,152,.,PUNCT
+7,test,153, Raw,VERB
+7,test,154,ther,VERB
+7,test,155, bir,NOUN
+7,test,156,y,NOUN
+7,test,157,ani,NOUN
+7,test,158,\n,SPACE
+7,test,159,16,NUM
+7,test,160,.,PUNCT
+7,test,161, Sind,PROPN
+7,test,162,hi,PROPN
+7,test,163, bir,NOUN
+7,test,164,y,NOUN
+7,test,165,ani,NOUN
+7,test,166,\n,SPACE
+7,test,167,17,NUM
+7,test,168,.,PUNCT
+7,test,169, Sri,PROPN
+7,test,170, L,PROPN
+7,test,171,ankan,PROPN
+7,test,172, bir,NOUN
+7,test,173,y,NOUN
+7,test,174,ani,NOUN
+7,test,175,\n,SPACE
+7,test,176,18,NUM
+7,test,177,.,PUNCT
+7,test,178, Th,NOUN
+7,test,179,al,NOUN
+7,test,180,ass,NOUN
+7,test,181,ery,NOUN
+7,test,182, bir,NOUN
+7,test,183,y,NOUN
+7,test,184,ani,NOUN
+8,test,0,",",PUNCT
+8,test,1, IB,PROPN
+8,test,2,",",PUNCT
+8,test,3, I,PROPN
+8,test,4,IA,PROPN
+8,test,5,",",PUNCT
+8,test,6, I,PROPN
+8,test,7,IB,PROPN
+8,test,8,",",PUNCT
+8,test,9, III,PROPN
+8,test,10,A,PROPN
+8,test,11,",",PUNCT
+8,test,12, II,PROPN
+8,test,13,IB,PROPN
+9,test,0, to,ADP
+9,test,1, the,DET
+9,test,2, given,VERB
+9,test,3, content,NOUN
+9,test,4,",",PUNCT
+9,test,5, the,DET
+9,test,6, church,NOUN
+9,test,7, that,PRON
+9,test,8, existed,VERB
+9,test,9, in,ADP
+9,test,10, ,SPACE
+9,test,11,180,NUM
+9,test,12,9,NUM
+9,test,13, is,AUX
+9,test,14, not,PART
+9,test,15, specified,VERB
+9,test,16,.,PUNCT
+9,test,17, The,DET
+9,test,18, passage,NOUN
+9,test,19, only,ADV
+9,test,20, mentions,VERB
+9,test,21, the,DET
+9,test,22, formation,NOUN
+9,test,23, of,ADP
+9,test,24, the,DET
+9,test,25, parish,PROPN
+9,test,26, in,ADP
+9,test,27, ,SPACE
+9,test,28,179,NUM
+9,test,29,3,NUM
+9,test,30, and,CCONJ
+9,test,31, the,DET
+9,test,32, construction,NOUN
+9,test,33, of,ADP
+9,test,34, a,DET
+9,test,35, more,ADV
+9,test,36, permanent,ADJ
+9,test,37, church,NOUN
+9,test,38, in,ADP
+9,test,39, ,SPACE
+9,test,40,181,NUM
+9,test,41,9,NUM
+9,test,42,",",PUNCT
+9,test,43, but,CCONJ
+9,test,44, does,AUX
+9,test,45, not,PART
+9,test,46, provide,VERB
+9,test,47, information,NOUN
+9,test,48, about,ADP
+9,test,49, the,DET
+9,test,50, church,NOUN
+9,test,51,'s,PART
+9,test,52, existence,NOUN
+9,test,53, in,ADP
+9,test,54, ,SPACE
+9,test,55,180,NUM
+9,test,56,9,NUM
+9,test,57,.,PUNCT
+9,test,58, Therefore,ADV
+9,test,59,",",PUNCT
+9,test,60, I,PRON
+9,test,61, am,AUX
+9,test,62, unable,ADJ
+9,test,63, to,PART
+9,test,64, answer,VERB
+9,test,65, based,VERB
+9,test,66, on,ADP
+9,test,67, the,DET
+9,test,68, given,VERB
+9,test,69, content,NOUN
+9,test,70,.,PUNCT
+10,test,0,",",PUNCT
+10,test,1, Anth,PROPN
+10,test,2,ology,PROPN
+10,test,3, ,SPACE
+10,test,4,3,NUM
+10,test,5, does,AUX
+10,test,6, include,VERB
+10,test,7, tracks,NOUN
+10,test,8, from,ADP
+10,test,9, the,DET
+10,test,10, White,PROPN
+10,test,11, Album,PROPN
+10,test,12,.,PUNCT
+11,test,0, on,ADP
+11,test,1, the,DET
+11,test,2, provided,VERB
+11,test,3, content,NOUN
+11,test,4,",",PUNCT
+11,test,5, I,PRON
+11,test,6, can,AUX
+11,test,7, conclude,VERB
+11,test,8, that,SCONJ
+11,test,9, the,DET
+11,test,10, number,NOUN
+11,test,11, of,ADP
+11,test,12, inhabitants,NOUN
+11,test,13, of,ADP
+11,test,14, Lone,PROPN
+11,test,15, Pine,PROPN
+11,test,16, who,PRON
+11,test,17, survived,VERB
+11,test,18, the,DET
+11,test,19, earthquake,NOUN
+11,test,20, is,AUX
+11,test,21,:\n\n,SPACE
+11,test,22,250,NUM
+11,test,23,-,SYM
+11,test,24,300,NUM
+11,test,25, (,PUNCT
+11,test,26,estimated,VERB
+11,test,27, inhabitants,NOUN
+11,test,28, of,ADP
+11,test,29, Lone,PROPN
+11,test,30, Pine,PROPN
+11,test,31,),PUNCT
+11,test,32, -,PUNCT
+11,test,33, ,SPACE
+11,test,34,27,NUM
+11,test,35, (,PUNCT
+11,test,36,known,VERB
+11,test,37, to,PART
+11,test,38, have,AUX
+11,test,39, per,VERB
+11,test,40,ished,VERB
+11,test,41,),PUNCT
+11,test,42, =,ADP
+11,test,43, ,SPACE
+11,test,44,223,NUM
+11,test,45,-,SYM
+11,test,46,273,NUM
+11,test,47,\n\n,SPACE
+11,test,48,So,ADV
+11,test,49,",",PUNCT
+11,test,50, the,DET
+11,test,51, number,NOUN
+11,test,52, of,ADP
+11,test,53, inhabitants,NOUN
+11,test,54, of,ADP
+11,test,55, Lone,PROPN
+11,test,56, Pine,PROPN
+11,test,57, who,PRON
+11,test,58, survived,VERB
+11,test,59, is,AUX
+11,test,60, between,ADP
+11,test,61, ,SPACE
+11,test,62,223,NUM
+11,test,63, and,CCONJ
+11,test,64, ,SPACE
+11,test,65,273,NUM
+11,test,66,.,PUNCT
+12,test,0, to,PART
+12,test,1, answer,VERB
+12,test,2, based,VERB
+12,test,3, on,ADP
+12,test,4, given,VERB
+12,test,5, content,NOUN
+12,test,6,.,PUNCT
+13,test,0, to,ADP
+13,test,1, the,DET
+13,test,2, provided,VERB
+13,test,3, text,NOUN
+13,test,4,",",PUNCT
+13,test,5, the,DET
+13,test,6, schools,NOUN
+13,test,7, located,VERB
+13,test,8, in,ADP
+13,test,9, the,DET
+13,test,10, area,NOUN
+13,test,11, are,AUX
+13,test,12,:\n\n,SPACE
+13,test,13,1,X
+13,test,14,.,PUNCT
+13,test,15, Nottingham,PROPN
+13,test,16, University,PROPN
+13,test,17, Academy,PROPN
+13,test,18, of,ADP
+13,test,19, Science,PROPN
+13,test,20, and,CCONJ
+13,test,21, Technology,PROPN
+13,test,22,\n,SPACE
+13,test,23,2,NUM
+13,test,24,.,PUNCT
+13,test,25, Nursery,NOUN
+13,test,26,\n,SPACE
+13,test,27,3,NUM
+13,test,28,.,PUNCT
+13,test,29, Primary,ADJ
+13,test,30, school,NOUN
+14,test,0, to,PART
+14,test,1, answer,VERB
+14,test,2, based,VERB
+14,test,3, on,ADP
+14,test,4, given,VERB
+14,test,5, content,NOUN
+14,test,6,.,PUNCT
+15,test,0, to,PART
+15,test,1, answer,VERB
+15,test,2, based,VERB
+15,test,3, on,ADP
+15,test,4, given,VERB
+15,test,5, content,NOUN
+15,test,6,.,PUNCT
+16,test,0, to,ADP
+16,test,1, the,DET
+16,test,2, passage,NOUN
+16,test,3,",",PUNCT
+16,test,4, Jak,PROPN
+16,test,5,ov,PROPN
+16,test,6, Mil,PROPN
+16,test,7,at,PROPN
+16,test,8,ovi,PROPN
+16,test,9,ć,PROPN
+16,test,10, won,VERB
+16,test,11, the,DET
+16,test,12, Mont,PROPN
+16,test,13,enegro,PROPN
+16,test,14, presidential,ADJ
+16,test,15, elections,NOUN
+16,test,16,",",PUNCT
+16,test,17, and,CCONJ
+16,test,18, in,ADP
+16,test,19, the,DET
+16,test,20, second,ADJ
+16,test,21, round,NOUN
+16,test,22,",",PUNCT
+16,test,23, he,PRON
+16,test,24, received,VERB
+16,test,25, roughly,ADV
+16,test,26, ,SPACE
+16,test,27,60,NUM
+16,test,28,%,NOUN
+16,test,29, of,ADP
+16,test,30, the,DET
+16,test,31, popular,ADJ
+16,test,32, vote,NOUN
+16,test,33,.,PUNCT
+17,test,0, James,PROPN
+17,test,1, Mara,PROPN
+17,test,2, was,AUX
+17,test,3, known,VERB
+17,test,4, for,ADP
+17,test,5, being,AUX
+17,test,6, the,DET
+17,test,7, political,ADJ
+17,test,8, adviser,NOUN
+17,test,9, to,ADP
+17,test,10, former,ADJ
+17,test,11, Tao,PROPN
+17,test,12,ise,PROPN
+17,test,13,ach,PROPN
+17,test,14, Charles,PROPN
+17,test,15, Ha,PROPN
+17,test,16,ug,PROPN
+17,test,17,hey,PROPN
+17,test,18,.,PUNCT
+18,test,0, to,ADP
+18,test,1, the,DET
+18,test,2, provided,VERB
+18,test,3, paragraph,NOUN
+18,test,4,",",PUNCT
+18,test,5, the,DET
+18,test,6, following,VERB
+18,test,7, actors,NOUN
+18,test,8, starred,VERB
+18,test,9, in,ADP
+18,test,10, the,DET
+18,test,11, Indiana,PROPN
+18,test,12, Jones,PROPN
+18,test,13, franchise,NOUN
+18,test,14, films,NOUN
+18,test,15, alongside,ADP
+18,test,16, Harrison,PROPN
+18,test,17, Ford,PROPN
+18,test,18,:\n\n,SPACE
+18,test,19,*,PUNCT
+18,test,20, Karen,PROPN
+18,test,21, Allen,PROPN
+18,test,22, (,PUNCT
+18,test,23,Mar,PROPN
+18,test,24,ion,PROPN
+18,test,25, Raven,PROPN
+18,test,26,wood,PROPN
+18,test,27,)\n,PUNCT
+18,test,28,*,PUNCT
+18,test,29, John,PROPN
+18,test,30, Rh,PROPN
+18,test,31,ys,PROPN
+18,test,32,-D,PUNCT
+18,test,33,av,PROPN
+18,test,34,ies,PROPN
+18,test,35, (,PUNCT
+18,test,36,S,PROPN
+18,test,37,allah,PROPN
+18,test,38,)\n,PUNCT
+18,test,39,*,PUNCT
+18,test,40, Kate,PROPN
+18,test,41, Cap,PROPN
+18,test,42,shaw,PROPN
+18,test,43, (,PUNCT
+18,test,44,Will,PROPN
+18,test,45,ie,PROPN
+18,test,46, Scott,PROPN
+18,test,47,)\n,PUNCT
+18,test,48,*,PUNCT
+18,test,49, Ke,PROPN
+18,test,50, H,PROPN
+18,test,51,uy,PROPN
+18,test,52, Qu,PROPN
+18,test,53,an,PROPN
+18,test,54, (,PUNCT
+18,test,55,Short,PROPN
+18,test,56, Round,PROPN
+18,test,57,)\n,PUNCT
+18,test,58,*,PUNCT
+18,test,59, Sean,PROPN
+18,test,60, Conn,PROPN
+18,test,61,ery,PROPN
+18,test,62, (,PUNCT
+18,test,63,Henry,PROPN
+18,test,64, Jones,PROPN
+18,test,65, Sr,PROPN
+18,test,66,.)\n,PROPN
+18,test,67,*,PUNCT
+18,test,68, Alison,PROPN
+18,test,69, Do,PROPN
+18,test,70,ody,PROPN
+18,test,71, (,PUNCT
+18,test,72,Dr,PROPN
+18,test,73,.,PROPN
+18,test,74, Elsa,PROPN
+18,test,75, Schneider,PROPN
+18,test,76,)\n,PUNCT
+18,test,77,*,PUNCT
+18,test,78, Julian,PROPN
+18,test,79, Glover,PROPN
+18,test,80, (,PUNCT
+18,test,81,W,PROPN
+18,test,82,alter,PROPN
+18,test,83, Donovan,PROPN
+18,test,84,)\n,PUNCT
+18,test,85,*,PUNCT
+18,test,86, C,PROPN
+18,test,87,ate,PROPN
+18,test,88, Blanch,PROPN
+18,test,89,ett,PROPN
+18,test,90, (,PUNCT
+18,test,91,I,PROPN
+18,test,92,rina,PROPN
+18,test,93, Sp,PROPN
+18,test,94,alk,PROPN
+18,test,95,o,PROPN
+18,test,96,)\n,PUNCT
+18,test,97,*,PUNCT
+18,test,98, Shia,PROPN
+18,test,99, La,PROPN
+18,test,100,Be,PROPN
+18,test,101,ou,PROPN
+18,test,102,f,PROPN
+18,test,103, (,PUNCT
+18,test,104,M,PROPN
+18,test,105,utt,PROPN
+18,test,106, Williams,PROPN
+18,test,107,/H,SYM
+18,test,108,en,PROPN
+18,test,109,ry,PROPN
+18,test,110, Jones,PROPN
+18,test,111, III,PROPN
+18,test,112,)\n,PUNCT
+18,test,113,*,PUNCT
+18,test,114, Ray,PROPN
+18,test,115, W,PROPN
+18,test,116,inst,PROPN
+18,test,117,one,PROPN
+18,test,118, (,PUNCT
+18,test,119,Mac,PROPN
+18,test,120,)\n,PUNCT
+18,test,121,*,PUNCT
+18,test,122, Ph,PROPN
+18,test,123,oe,PROPN
+18,test,124,be,PROPN
+18,test,125, Wall,PROPN
+18,test,126,er,PROPN
+18,test,127,-B,PUNCT
+18,test,128,ridge,PROPN
+18,test,129, (,PUNCT
+18,test,130,new,ADJ
+18,test,131, cast,NOUN
+18,test,132, member,NOUN
+18,test,133,)\n,PUNCT
+18,test,134,*,PUNCT
+18,test,135, M,PROPN
+18,test,136,ads,PROPN
+18,test,137, M,PROPN
+18,test,138,ikk,PROPN
+18,test,139,elsen,PROPN
+18,test,140, (,PUNCT
+18,test,141,new,ADJ
+18,test,142, cast,NOUN
+18,test,143, member,NOUN
+18,test,144,)\n,PUNCT
+18,test,145,*,PUNCT
+18,test,146, Thomas,PROPN
+18,test,147, K,PROPN
+18,test,148,ret,PROPN
+18,test,149,sch,PROPN
+18,test,150,mann,PROPN
+18,test,151, (,PUNCT
+18,test,152,new,ADJ
+18,test,153, cast,NOUN
+18,test,154, member,NOUN
+18,test,155,)\n,PUNCT
+18,test,156,*,PUNCT
+18,test,157, Boyd,PROPN
+18,test,158, Hol,PROPN
+18,test,159,brook,PROPN
+18,test,160, (,PUNCT
+18,test,161,new,ADJ
+18,test,162, cast,NOUN
+18,test,163, member,NOUN
+18,test,164,)\n,PUNCT
+18,test,165,*,PUNCT
+18,test,166, Shaun,PROPN
+18,test,167,ette,PROPN
+18,test,168, Ren,PROPN
+18,test,169,ée,PROPN
+18,test,170, Wilson,PROPN
+18,test,171, (,PUNCT
+18,test,172,new,ADJ
+18,test,173, cast,NOUN
+18,test,174, member,NOUN
+18,test,175,)\n,PUNCT
+18,test,176,*,PUNCT
+18,test,177, Toby,PROPN
+18,test,178, Jones,PROPN
+18,test,179, (,PUNCT
+18,test,180,new,ADJ
+18,test,181, cast,NOUN
+18,test,182, member,NOUN
+18,test,183,)\n,PUNCT
+18,test,184,*,PUNCT
+18,test,185, Antonio,PROPN
+18,test,186, B,PROPN
+18,test,187,ander,PROPN
+18,test,188,as,PROPN
+18,test,189, (,PUNCT
+18,test,190,new,ADJ
+18,test,191, cast,NOUN
+18,test,192, member,NOUN
+18,test,193,),PUNCT
+19,test,0, to,ADP
+19,test,1, the,DET
+19,test,2, provided,VERB
+19,test,3, content,NOUN
+19,test,4,",",PUNCT
+19,test,5, the,DET
+19,test,6, books,NOUN
+19,test,7, in,ADP
+19,test,8, the,DET
+19,test,9, Lord,PROPN
+19,test,10, of,ADP
+19,test,11, the,DET
+19,test,12, Rings,PROPN
+19,test,13, trilogy,NOUN
+19,test,14, are,AUX
+19,test,15,:\n\n,SPACE
+19,test,16,1,X
+19,test,17,.,PUNCT
+19,test,18, The,DET
+19,test,19, Fellowship,PROPN
+19,test,20, of,ADP
+19,test,21, the,DET
+19,test,22, Ring,PROPN
+19,test,23, (,PUNCT
+19,test,24,contains,VERB
+19,test,25, two,NUM
+19,test,26, books,NOUN
+19,test,27,)\n,PUNCT
+19,test,28,2,NUM
+19,test,29,.,PUNCT
+19,test,30, The,DET
+19,test,31, Two,NUM
+19,test,32, Towers,NOUN
+19,test,33, (,PUNCT
+19,test,34,contains,VERB
+19,test,35, two,NUM
+19,test,36, books,NOUN
+19,test,37,)\n,PUNCT
+19,test,38,3,NUM
+19,test,39,.,PUNCT
+19,test,40, The,DET
+19,test,41, Return,PROPN
+19,test,42, of,ADP
+19,test,43, the,DET
+19,test,44, King,PROPN
+19,test,45, (,PUNCT
+19,test,46,contains,VERB
+19,test,47, two,NUM
+19,test,48, books,NOUN
+19,test,49,)\n\n,SPACE
+19,test,50,So,ADV
+19,test,51,",",PUNCT
+19,test,52, the,DET
+19,test,53, six,NUM
+19,test,54, books,NOUN
+19,test,55, in,ADP
+19,test,56, the,DET
+19,test,57, Lord,PROPN
+19,test,58, of,ADP
+19,test,59, the,DET
+19,test,60, Rings,PROPN
+19,test,61, are,AUX
+19,test,62,:\n\n,SPACE
+19,test,63,Book,PROPN
+19,test,64, ,SPACE
+19,test,65,1,NUM
+19,test,66,:,PUNCT
+19,test,67, The,DET
+19,test,68, Fellowship,PROPN
+19,test,69, of,ADP
+19,test,70, the,DET
+19,test,71, Ring,PROPN
+19,test,72,\n,SPACE
+19,test,73,Book,PROPN
+19,test,74, ,SPACE
+19,test,75,2,NUM
+19,test,76,:,PUNCT
+19,test,77, The,DET
+19,test,78, Council,PROPN
+19,test,79, of,ADP
+19,test,80, El,PROPN
+19,test,81,r,PROPN
+19,test,82,ond,PROPN
+19,test,83,\n,SPACE
+19,test,84,Book,PROPN
+19,test,85, ,SPACE
+19,test,86,3,NUM
+19,test,87,:,PUNCT
+19,test,88, The,DET
+19,test,89, Two,NUM
+19,test,90, Towers,NOUN
+19,test,91,\n,SPACE
+19,test,92,Book,PROPN
+19,test,93, ,SPACE
+19,test,94,4,NUM
+19,test,95,:,PUNCT
+19,test,96, The,DET
+19,test,97, Journey,PROPN
+19,test,98, to,ADP
+19,test,99, M,PROPN
+19,test,100,ord,PROPN
+19,test,101,or,PROPN
+19,test,102,\n,SPACE
+19,test,103,Book,PROPN
+19,test,104, ,SPACE
+19,test,105,5,NUM
+19,test,106,:,PUNCT
+19,test,107, The,DET
+19,test,108, War,PROPN
+19,test,109, of,ADP
+19,test,110, the,DET
+19,test,111, Ring,PROPN
+19,test,112,\n,SPACE
+19,test,113,Book,PROPN
+19,test,114, ,SPACE
+19,test,115,6,NUM
+19,test,116,:,PUNCT
+19,test,117, The,DET
+19,test,118, Return,PROPN
+19,test,119, of,ADP
+19,test,120, the,DET
+19,test,121, King,NOUN
+20,test,0, to,ADP
+20,test,1, the,DET
+20,test,2, reference,NOUN
+20,test,3, text,NOUN
+20,test,4,",",PUNCT
+20,test,5, the,DET
+20,test,6, following,VERB
+20,test,7, artists,NOUN
+20,test,8, sang,VERB
+20,test,9," """,PUNCT
+20,test,10,It,PRON
+20,test,11,'s,AUX
+20,test,12, a,DET
+20,test,13, Great,ADJ
+20,test,14, Day,NOUN
+20,test,15, to,PART
+20,test,16, Be,AUX
+20,test,17, Alive,ADJ
+20,test,18,""":\n\n",SPACE
+20,test,19,1,X
+20,test,20,.,PUNCT
+20,test,21, Jon,PROPN
+20,test,22, Randall,PROPN
+20,test,23,\n,SPACE
+20,test,24,2,NUM
+20,test,25,.,PUNCT
+20,test,26, Dar,PROPN
+20,test,27,rell,PROPN
+20,test,28, Scott,PROPN
+20,test,29,\n,SPACE
+20,test,30,3,NUM
+20,test,31,.,PUNCT
+20,test,32, The,DET
+20,test,33, Sky,PROPN
+20,test,34, Kings,NOUN
+20,test,35,\n,SPACE
+20,test,36,4,NUM
+20,test,37,.,PUNCT
+20,test,38, Travis,PROPN
+20,test,39, T,PROPN
+20,test,40,ritt,PROPN
+20,test,41,\n,SPACE
+20,test,42,5,NUM
+20,test,43,.,PUNCT
+20,test,44, Pat,PROPN
+20,test,45, Green,PROPN
+20,test,46, and,CCONJ
+20,test,47, Cory,PROPN
+20,test,48, Morrow,PROPN
+20,test,49,\n,SPACE
+20,test,50,6,NUM
+20,test,51,.,PUNCT
+20,test,52, Nik,PROPN
+20,test,53,o,PROPN
+20,test,54, Moon,PROPN
+21,test,0, to,ADP
+21,test,1, the,DET
+21,test,2, given,VERB
+21,test,3, content,NOUN
+21,test,4,",",PUNCT
+21,test,5, the,DET
+21,test,6, sword,NOUN
+21,test,7, D,PROPN
+21,test,8,yr,PROPN
+21,test,9,n,PROPN
+21,test,10,wyn,PROPN
+21,test,11, lost,VERB
+21,test,12, its,PRON
+21,test,13, power,NOUN
+21,test,14, after,SCONJ
+21,test,15, T,PROPN
+21,test,16,aran,PROPN
+21,test,17, used,VERB
+21,test,18, it,PRON
+21,test,19, to,PART
+21,test,20, kill,VERB
+21,test,21, A,PROPN
+21,test,22,rawn,PROPN
+21,test,23,",",PUNCT
+21,test,24, and,CCONJ
+21,test,25, with,ADP
+21,test,26, the,DET
+21,test,27, death,NOUN
+21,test,28, of,ADP
+21,test,29, A,PROPN
+21,test,30,rawn,PROPN
+21,test,31,",",PUNCT
+21,test,32, the,DET
+21,test,33, stronghold,NOUN
+21,test,34, of,ADP
+21,test,35, An,PROPN
+21,test,36,nu,PROPN
+21,test,37,vin,PROPN
+21,test,38, burst,VERB
+21,test,39, into,ADP
+21,test,40, flames,NOUN
+21,test,41, and,CCONJ
+21,test,42, fell,VERB
+21,test,43, in,ADP
+21,test,44, ruins,NOUN
+21,test,45,",",PUNCT
+21,test,46, destroying,VERB
+21,test,47, all,DET
+21,test,48, the,DET
+21,test,49, magical,ADJ
+21,test,50, implements,NOUN
+21,test,51, inside,ADV
+21,test,52,",",PUNCT
+21,test,53, including,VERB
+21,test,54, the,DET
+21,test,55, sword,NOUN
+21,test,56,'s,PART
+21,test,57, magic,NOUN
+21,test,58,.,PUNCT
+22,test,0,land,PROPN
+22,test,1, started,VERB
+22,test,2, formal,ADJ
+22,test,3, relations,NOUN
+22,test,4, with,ADP
+22,test,5, NATO,PROPN
+22,test,6, in,ADP
+22,test,7, ,SPACE
+22,test,8,199,NUM
+22,test,9,4,NUM
+22,test,10,.,PUNCT
+23,test,0,land,PROPN
+23,test,1, became,VERB
+23,test,2, a,DET
+23,test,3, member,NOUN
+23,test,4, of,ADP
+23,test,5, NATO,PROPN
+23,test,6, on,ADP
+23,test,7, ,SPACE
+23,test,8,4,NUM
+23,test,9, April,PROPN
+23,test,10, ,SPACE
+23,test,11,202,NUM
+23,test,12,3,NUM
+23,test,13,.,PUNCT
+24,test,0,",",PUNCT
+24,test,1, Rajasthan,PROPN
+24,test,2, has,VERB
+24,test,3, winters,NOUN
+24,test,4,.,PUNCT
+25,test,0, origin,NOUN
+25,test,1, of,ADP
+25,test,2, Dog,PROPN
+25,test,3, Day,PROPN
+25,test,4, After,PROPN
+25,test,5,noon,PROPN
+25,test,6, is,AUX
+25,test,7, based,VERB
+25,test,8, on,ADP
+25,test,9, the,DET
+25,test,10, Life,PROPN
+25,test,11, magazine,NOUN
+25,test,12, article,NOUN
+25,test,13," """,PUNCT
+25,test,14,The,DET
+25,test,15, Boys,PROPN
+25,test,16, in,ADP
+25,test,17, the,DET
+25,test,18, Bank,PROPN
+25,test,19,"""",PUNCT
+25,test,20, by,ADP
+25,test,21, P,PROPN
+25,test,22,.,PROPN
+25,test,23, F,PROPN
+25,test,24,.,PROPN
+25,test,25, Kl,PROPN
+25,test,26,uge,PROPN
+25,test,27, and,CCONJ
+25,test,28, Thomas,PROPN
+25,test,29, Moore,PROPN
+25,test,30,",",PUNCT
+25,test,31, which,PRON
+25,test,32, chronic,VERB
+25,test,33,led,VERB
+25,test,34, the,DET
+25,test,35, ,SPACE
+25,test,36,197,NUM
+25,test,37,2,NUM
+25,test,38, robbery,NOUN
+25,test,39, and,CCONJ
+25,test,40, hostage,NOUN
+25,test,41, situation,NOUN
+25,test,42, led,VERB
+25,test,43, by,ADP
+25,test,44, John,PROPN
+25,test,45, Woj,PROPN
+25,test,46,t,PROPN
+25,test,47,ow,PROPN
+25,test,48,icz,PROPN
+25,test,49, and,CCONJ
+25,test,50, Salv,PROPN
+25,test,51,atore,PROPN
+25,test,52, Natur,PROPN
+25,test,53,ile,PROPN
+25,test,54, at,ADP
+25,test,55, a,DET
+25,test,56, Chase,PROPN
+25,test,57, Manhattan,PROPN
+25,test,58, branch,NOUN
+25,test,59, in,ADP
+25,test,60, Brooklyn,PROPN
+25,test,61,.,PUNCT
+26,test,0, on,ADP
+26,test,1, the,DET
+26,test,2, provided,VERB
+26,test,3, paragraph,NOUN
+26,test,4,",",PUNCT
+26,test,5, Jerry,PROPN
+26,test,6, Garcia,PROPN
+26,test,7, was,AUX
+26,test,8, born,VERB
+26,test,9, in,ADP
+26,test,10, San,PROPN
+26,test,11, Francisco,PROPN
+26,test,12,",",PUNCT
+26,test,13, California,PROPN
+26,test,14,.,PUNCT
+26,test,15, He,PRON
+26,test,16, had,VERB
+26,test,17, ,SPACE
+26,test,18,9,NUM
+26,test,19, fingers,NOUN
+26,test,20,",",PUNCT
+26,test,21, having,AUX
+26,test,22, lost,VERB
+26,test,23, part,NOUN
+26,test,24, of,ADP
+26,test,25, one,NUM
+26,test,26, finger,NOUN
+26,test,27, when,SCONJ
+26,test,28, he,PRON
+26,test,29, was,AUX
+26,test,30, four,NUM
+26,test,31, years,NOUN
+26,test,32, old,ADJ
+26,test,33,.,PUNCT
+26,test,34, He,PRON
+26,test,35, attended,VERB
+26,test,36, the,DET
+26,test,37, California,PROPN
+26,test,38, School,PROPN
+26,test,39, of,ADP
+26,test,40, Fine,PROPN
+26,test,41, Arts,PROPN
+26,test,42, (,PUNCT
+26,test,43,now,ADV
+26,test,44, the,DET
+26,test,45, San,PROPN
+26,test,46, Francisco,PROPN
+26,test,47, Art,PROPN
+26,test,48, Institute,PROPN
+26,test,49,).,PUNCT
+27,test,0, on,ADP
+27,test,1, the,DET
+27,test,2, provided,VERB
+27,test,3, content,NOUN
+27,test,4,",",PUNCT
+27,test,5, it,PRON
+27,test,6, can,AUX
+27,test,7, be,AUX
+27,test,8, concluded,VERB
+27,test,9, that,SCONJ
+27,test,10, HC,PROPN
+27,test,11, Dav,PROPN
+27,test,12,os,PROPN
+27,test,13, is,AUX
+27,test,14, a,DET
+27,test,15, strong,ADJ
+27,test,16, force,NOUN
+27,test,17, in,ADP
+27,test,18, the,DET
+27,test,19, National,PROPN
+27,test,20, League,PROPN
+27,test,21, (,PUNCT
+27,test,22,NL,PROPN
+27,test,23,),PUNCT
+27,test,24, and,CCONJ
+27,test,25, often,ADV
+27,test,26, has,VERB
+27,test,27, a,DET
+27,test,28, good,ADJ
+27,test,29, team,NOUN
+27,test,30,",",PUNCT
+27,test,31, as,SCONJ
+27,test,32, they,PRON
+27,test,33, have,AUX
+27,test,34, won,VERB
+27,test,35, several,ADJ
+27,test,36, league,NOUN
+27,test,37, championships,NOUN
+27,test,38, and,CCONJ
+27,test,39, have,VERB
+27,test,40, a,DET
+27,test,41, history,NOUN
+27,test,42, of,ADP
+27,test,43, bolster,VERB
+27,test,44,ing,VERB
+27,test,45, their,PRON
+27,test,46, roster,NOUN
+27,test,47, with,ADP
+27,test,48, Swiss,ADJ
+27,test,49, national,ADJ
+27,test,50, team,NOUN
+27,test,51, players,NOUN
+27,test,52, and,CCONJ
+27,test,53, players,NOUN
+27,test,54, who,PRON
+27,test,55, once,ADV
+27,test,56, played,VERB
+27,test,57, for,ADP
+27,test,58, National,PROPN
+27,test,59, Hockey,PROPN
+27,test,60, League,PROPN
+27,test,61, teams,NOUN
+27,test,62,.,PUNCT
+28,test,0, on,ADP
+28,test,1, the,DET
+28,test,2, provided,VERB
+28,test,3, content,NOUN
+28,test,4,",",PUNCT
+28,test,5, the,DET
+28,test,6, country,NOUN
+28,test,7, that,PRON
+28,test,8, had,VERB
+28,test,9, wars,NOUN
+28,test,10, with,ADP
+28,test,11, Egypt,PROPN
+28,test,12, is,AUX
+28,test,13, Israel,PROPN
+28,test,14,",",PUNCT
+28,test,15, as,SCONJ
+28,test,16, mentioned,VERB
+28,test,17, in,ADP
+28,test,18, the,DET
+28,test,19, passage,NOUN
+28,test,20,:,PUNCT
+28,test,21," """,PUNCT
+28,test,22,Egypt,PROPN
+28,test,23, fought,VERB
+28,test,24, several,ADJ
+28,test,25, armed,ADJ
+28,test,26, conflicts,NOUN
+28,test,27, with,ADP
+28,test,28, Israel,PROPN
+28,test,29, in,ADP
+28,test,30, ,SPACE
+28,test,31,194,NUM
+28,test,32,8,NUM
+28,test,33,",",PUNCT
+28,test,34, ,SPACE
+28,test,35,195,NUM
+28,test,36,6,NUM
+28,test,37,",",PUNCT
+28,test,38, ,SPACE
+28,test,39,196,NUM
+28,test,40,7,NUM
+28,test,41, and,CCONJ
+28,test,42, ,SPACE
+28,test,43,197,NUM
+28,test,44,3,NUM
+28,test,45,""".\n\n",SPACE
+28,test,46,The,DET
+28,test,47, country,NOUN
+28,test,48, that,PRON
+28,test,49, formed,VERB
+28,test,50, an,DET
+28,test,51, ally,NOUN
+28,test,52, to,ADP
+28,test,53, Egypt,PROPN
+28,test,54, is,AUX
+28,test,55, not,PART
+28,test,56, explicitly,ADV
+28,test,57, mentioned,VERB
+28,test,58, in,ADP
+28,test,59, the,DET
+28,test,60, passage,NOUN
+28,test,61,.,PUNCT
+29,test,0, Durant,PROPN
+29,test,1, was,AUX
+29,test,2, traded,VERB
+29,test,3, to,ADP
+29,test,4, the,DET
+29,test,5, Suns,PROPN
+29,test,6, for,ADP
+29,test,7, Mik,PROPN
+29,test,8,al,PROPN
+29,test,9, Bridges,PROPN
+29,test,10,",",PUNCT
+29,test,11, Cameron,PROPN
+29,test,12, Johnson,PROPN
+29,test,13,",",PUNCT
+29,test,14, Jae,PROPN
+29,test,15, Crow,PROPN
+29,test,16,der,PROPN
+29,test,17,",",PUNCT
+29,test,18, four,NUM
+29,test,19, unprotected,ADJ
+29,test,20, first,ADJ
+29,test,21,-round,NOUN
+29,test,22, picks,NOUN
+29,test,23,",",PUNCT
+29,test,24, and,CCONJ
+29,test,25, a,DET
+29,test,26, ,SPACE
+29,test,27,202,NUM
+29,test,28,8,NUM
+29,test,29, first,ADJ
+29,test,30,-round,NOUN
+29,test,31, pick,NOUN
+29,test,32, swap,NOUN
+29,test,33,.,PUNCT
+30,test,0, to,PART
+30,test,1, answer,VERB
+30,test,2, based,VERB
+30,test,3, on,ADP
+30,test,4, given,VERB
+30,test,5, content,NOUN
+30,test,6,.,PUNCT
+31,test,0, nick,NOUN
+31,test,1,names,NOUN
+31,test,2, of,ADP
+31,test,3, Stef,PROPN
+31,test,4,ano,PROPN
+31,test,5, Mag,PROPN
+31,test,6,add,PROPN
+31,test,7,ino,PROPN
+31,test,8, are,AUX
+31,test,9," """,PUNCT
+31,test,10,Don,PROPN
+31,test,11, Stef,PROPN
+31,test,12,ano,PROPN
+31,test,13,"""",PUNCT
+31,test,14, and,CCONJ
+31,test,15," """,PUNCT
+31,test,16,The,DET
+31,test,17, Undert,PROPN
+31,test,18,aker,PROPN
+31,test,19,""".",PUNCT
+32,test,0, to,ADP
+32,test,1, the,DET
+32,test,2, passage,NOUN
+32,test,3,",",PUNCT
+32,test,4, Elizabeth,PROPN
+32,test,5, Taylor,PROPN
+32,test,6, moved,VERB
+32,test,7, to,ADP
+32,test,8, Los,PROPN
+32,test,9, Angeles,PROPN
+32,test,10, in,ADP
+32,test,11, ,SPACE
+32,test,12,193,NUM
+32,test,13,9,NUM
+32,test,14,.,PUNCT
+33,test,0, John,PROPN
+33,test,1,'s,PART
+33,test,2, Church,PROPN
+33,test,3, of,ADP
+33,test,4, England,PROPN
+33,test,5, Church,PROPN
+33,test,6,",",PUNCT
+33,test,7, St,PROPN
+33,test,8, Joseph,PROPN
+33,test,9,'s,PART
+33,test,10, Roman,PROPN
+33,test,11, Catholic,PROPN
+33,test,12, Church,PROPN
+33,test,13,",",PUNCT
+33,test,14, Ab,PROPN
+33,test,15,ing,PROPN
+33,test,16,don,PROPN
+33,test,17, Road,PROPN
+33,test,18, Gospel,PROPN
+33,test,19, Hall,PROPN
+34,test,0, primary,ADJ
+34,test,1, features,NOUN
+34,test,2, of,ADP
+34,test,3, a,DET
+34,test,4, gravity,NOUN
+34,test,5, hill,NOUN
+34,test,6, are,AUX
+34,test,7,:\n\n,SPACE
+34,test,8,*,PUNCT
+34,test,9, The,DET
+34,test,10, layout,NOUN
+34,test,11, of,ADP
+34,test,12, the,DET
+34,test,13, surrounding,VERB
+34,test,14, land,NOUN
+34,test,15, produces,VERB
+34,test,16, an,DET
+34,test,17, optical,ADJ
+34,test,18, illusion,NOUN
+34,test,19,\n,SPACE
+34,test,20,*,PUNCT
+34,test,21, A,DET
+34,test,22, slight,ADJ
+34,test,23, downhill,ADV
+34,test,24, slope,NOUN
+34,test,25, appears,VERB
+34,test,26, to,PART
+34,test,27, be,AUX
+34,test,28, an,DET
+34,test,29, uphill,ADJ
+34,test,30, slope,NOUN
+34,test,31,\n,SPACE
+34,test,32,*,PUNCT
+34,test,33, A,DET
+34,test,34, car,NOUN
+34,test,35, left,VERB
+34,test,36, out,ADP
+34,test,37, of,ADP
+34,test,38, gear,NOUN
+34,test,39, will,AUX
+34,test,40, appear,VERB
+34,test,41, to,PART
+34,test,42, be,AUX
+34,test,43, rolling,VERB
+34,test,44, uphill,ADJ
+34,test,45, against,ADP
+34,test,46, gravity,NOUN
+35,test,0, are,AUX
+35,test,1, the,DET
+35,test,2, most,ADV
+35,test,3, visited,VERB
+35,test,4, countries,NOUN
+35,test,5, in,ADP
+35,test,6, Africa,PROPN
+35,test,7, in,ADP
+35,test,8, ,SPACE
+35,test,9,201,NUM
+35,test,10,9,NUM
+35,test,11,",",PUNCT
+35,test,12, listed,VERB
+35,test,13, in,ADP
+35,test,14, bullets,NOUN
+35,test,15, in,ADP
+35,test,16, the,DET
+35,test,17, format,NOUN
+35,test,18, {,PUNCT
+35,test,19,Country,PROPN
+35,test,20,},PUNCT
+35,test,21, -,PUNCT
+35,test,22, {,PUNCT
+35,test,23,International,ADJ
+35,test,24, tourist,NOUN
+35,test,25, arrivals,NOUN
+35,test,26, (,PUNCT
+35,test,27,201,NUM
+35,test,28,9,NUM
+35,test,29,)},PUNCT
+35,test,30,:\n\n,SPACE
+35,test,31,•,VERB
+35,test,32, Egypt,PROPN
+35,test,33, -,PUNCT
+35,test,34, ,SPACE
+35,test,35,13,NUM
+35,test,36,.,NUM
+35,test,37,0,NUM
+35,test,38, million,NUM
+35,test,39,\n,SPACE
+35,test,40,•,VERB
+35,test,41, Morocco,PROPN
+35,test,42, -,PUNCT
+35,test,43, ,SPACE
+35,test,44,12,NUM
+35,test,45,.,NUM
+35,test,46,9,NUM
+35,test,47, million,NUM
+35,test,48,\n,SPACE
+35,test,49,•,NUM
+35,test,50, South,PROPN
+35,test,51, Africa,PROPN
+35,test,52, -,PUNCT
+35,test,53, ,SPACE
+35,test,54,10,NUM
+35,test,55,.,NUM
+35,test,56,2,NUM
+35,test,57, million,NUM
+35,test,58,\n,SPACE
+35,test,59,•,VERB
+35,test,60, Tunisia,PROPN
+35,test,61, -,PUNCT
+35,test,62, ,SPACE
+35,test,63,9,NUM
+35,test,64,.,NUM
+35,test,65,4,NUM
+35,test,66, million,NUM
+35,test,67,\n,SPACE
+35,test,68,•,VERB
+35,test,69, Algeria,PROPN
+35,test,70, -,PUNCT
+35,test,71, ,SPACE
+35,test,72,2,NUM
+35,test,73,.,NUM
+35,test,74,4,NUM
+35,test,75, million,NUM
+35,test,76,\n,SPACE
+35,test,77,•,VERB
+35,test,78, Zimbabwe,PROPN
+35,test,79, -,PUNCT
+35,test,80, ,SPACE
+35,test,81,2,NUM
+35,test,82,.,NUM
+35,test,83,3,NUM
+35,test,84, million,NUM
+35,test,85,\n,SPACE
+35,test,86,•,VERB
+35,test,87, Moz,PROPN
+35,test,88,ambique,PROPN
+35,test,89, -,PUNCT
+35,test,90, ,SPACE
+35,test,91,2,NUM
+35,test,92,.,NUM
+35,test,93,0,NUM
+35,test,94, million,NUM
+35,test,95,\n,SPACE
+35,test,96,•,VERB
+35,test,97, Ivory,PROPN
+35,test,98, Coast,PROPN
+35,test,99, -,PUNCT
+35,test,100, ,SPACE
+35,test,101,2,NUM
+35,test,102,.,NUM
+35,test,103,0,NUM
+35,test,104, million,NUM
+35,test,105,\n,SPACE
+35,test,106,•,VERB
+35,test,107, Kenya,PROPN
+35,test,108, -,PUNCT
+35,test,109, ,SPACE
+35,test,110,1,NUM
+35,test,111,.,NUM
+35,test,112,9,NUM
+35,test,113, million,NUM
+35,test,114,\n,SPACE
+35,test,115,•,VERB
+35,test,116, Bot,PROPN
+35,test,117,swana,PROPN
+35,test,118, -,PUNCT
+35,test,119, ,SPACE
+35,test,120,1,NUM
+35,test,121,.,NUM
+35,test,122,7,NUM
+35,test,123, million,NUM
+36,test,0, states,NOUN
+36,test,1, that,PRON
+36,test,2, are,AUX
+36,test,3, part,NOUN
+36,test,4, of,ADP
+36,test,5, the,DET
+36,test,6, Western,PROPN
+36,test,7, Gh,PROPN
+36,test,8,ats,PROPN
+36,test,9, are,AUX
+36,test,10,:\n\n,SPACE
+36,test,11,1,X
+36,test,12,.,PUNCT
+36,test,13, Gujarat,NOUN
+36,test,14,\n,SPACE
+36,test,15,2,NUM
+36,test,16,.,PUNCT
+36,test,17, Maharashtra,PROPN
+36,test,18,\n,SPACE
+36,test,19,3,NUM
+36,test,20,.,PUNCT
+36,test,21, Goa,PROPN
+36,test,22,\n,SPACE
+36,test,23,4,NUM
+36,test,24,.,PUNCT
+36,test,25, Karnataka,PROPN
+36,test,26,\n,SPACE
+36,test,27,5,NUM
+36,test,28,.,PUNCT
+36,test,29, Kerala,PROPN
+36,test,30,\n,SPACE
+36,test,31,6,NUM
+36,test,32,.,PUNCT
+36,test,33, Tamil,PROPN
+36,test,34, Nadu,PROPN
+37,test,0, are,AUX
+37,test,1, the,DET
+37,test,2, ingredients,NOUN
+37,test,3, required,VERB
+37,test,4, to,PART
+37,test,5, prepare,VERB
+37,test,6, gu,NOUN
+37,test,7,acam,NOUN
+37,test,8,ole,NOUN
+37,test,9,",",PUNCT
+37,test,10, separated,VERB
+37,test,11, by,ADP
+37,test,12, commas,NOUN
+37,test,13,:\n\n,SPACE
+37,test,14,Av,PROPN
+37,test,15,oc,PROPN
+37,test,16,ados,PROPN
+37,test,17,",",PUNCT
+37,test,18, salt,NOUN
+37,test,19,",",PUNCT
+37,test,20, lime,NOUN
+37,test,21, juice,NOUN
+37,test,22,",",PUNCT
+37,test,23, cil,NOUN
+37,test,24,antro,NOUN
+37,test,25,",",PUNCT
+37,test,26, onions,NOUN
+37,test,27,",",PUNCT
+37,test,28, jal,NOUN
+37,test,29,ape,NOUN
+37,test,30,ños,NOUN
+38,test,0, to,ADP
+38,test,1, the,DET
+38,test,2, given,VERB
+38,test,3, content,NOUN
+38,test,4,",",PUNCT
+38,test,5, Michael,PROPN
+38,test,6, Fl,PROPN
+38,test,7,avin,PROPN
+38,test,8,'s,PART
+38,test,9, book,NOUN
+38,test,10, suggests,VERB
+38,test,11, that,SCONJ
+38,test,12, Benjamin,PROPN
+38,test,13, Dis,PROPN
+38,test,14,rael,PROPN
+38,test,15,i,PROPN
+38,test,16, was,AUX
+38,test,17, deep,ADJ
+38,test,18, in,ADP
+38,test,19, debt,NOUN
+38,test,20, at,ADP
+38,test,21, the,DET
+38,test,22, time,NOUN
+38,test,23, he,PRON
+38,test,24, wrote,VERB
+38,test,25, Ven,PROPN
+38,test,26,et,PROPN
+38,test,27,ia,PROPN
+38,test,28,",",PUNCT
+38,test,29, which,PRON
+38,test,30, implies,VERB
+38,test,31, that,SCONJ
+38,test,32, he,PRON
+38,test,33, was,AUX
+38,test,34, not,PART
+38,test,35, wealthy,ADJ
+38,test,36,.,PUNCT
+39,test,0, are,AUX
+39,test,1, the,DET
+39,test,2, names,NOUN
+39,test,3, of,ADP
+39,test,4, the,DET
+39,test,5, islands,NOUN
+39,test,6, located,VERB
+39,test,7, on,ADP
+39,test,8, the,DET
+39,test,9, Eastern,PROPN
+39,test,10, Group,PROPN
+39,test,11, of,ADP
+39,test,12, the,DET
+39,test,13, Az,PROPN
+39,test,14,ores,PROPN
+39,test,15, plateau,NOUN
+39,test,16,",",PUNCT
+39,test,17, separated,VERB
+39,test,18, by,ADP
+39,test,19, commas,NOUN
+39,test,20,:\n\n,SPACE
+39,test,21,S,PROPN
+39,test,22,ão,PROPN
+39,test,23, Miguel,PROPN
+39,test,24,",",PUNCT
+39,test,25, Santa,PROPN
+39,test,26, Maria,PROPN
+39,test,27,",",PUNCT
+39,test,28, Form,PROPN
+39,test,29,ig,PROPN
+39,test,30,as,PROPN
+39,test,31, Is,NOUN
+39,test,32,lets,NOUN
+40,test,0, on,ADP
+40,test,1, the,DET
+40,test,2, provided,VERB
+40,test,3, content,NOUN
+40,test,4,",",PUNCT
+40,test,5, the,DET
+40,test,6, dates,NOUN
+40,test,7, the,DET
+40,test,8, B,PROPN
+40,test,9,orne,PROPN
+40,test,10,o,PROPN
+40,test,11, visited,VERB
+40,test,12, B,PROPN
+40,test,13,enc,PROPN
+40,test,14,ool,PROPN
+40,test,15,en,PROPN
+40,test,16, are,AUX
+40,test,17,:\n\n,SPACE
+40,test,18,*,PUNCT
+40,test,19, December,PROPN
+40,test,20, ,SPACE
+40,test,21,26,NUM
+40,test,22,",",PUNCT
+40,test,23, ,SPACE
+40,test,24,171,NUM
+40,test,25,4,NUM
+40,test,26,\n,SPACE
+40,test,27,*,NUM
+40,test,28, ,SPACE
+40,test,29,9,NUM
+40,test,30, February,PROPN
+40,test,31, ,SPACE
+40,test,32,171,NUM
+40,test,33,5,NUM
+40,test,34,\n,SPACE
+40,test,35,*,NUM
+40,test,36, ,SPACE
+40,test,37,29,NUM
+40,test,38, March,PROPN
+40,test,39, ,SPACE
+40,test,40,171,NUM
+40,test,41,5,NUM
+40,test,42,\n,SPACE
+40,test,43,*,PUNCT
+40,test,44, ,SPACE
+40,test,45,24,NUM
+40,test,46, August,PROPN
+40,test,47, ,SPACE
+40,test,48,171,NUM
+40,test,49,5,NUM
+40,test,50,\n,SPACE
+40,test,51,*,NUM
+40,test,52, ,SPACE
+40,test,53,30,NUM
+40,test,54, May,PROPN
+40,test,55, ,SPACE
+40,test,56,171,NUM
+40,test,57,6,NUM
+41,test,0, is,AUX
+41,test,1, the,DET
+41,test,2, list,NOUN
+41,test,3, of,ADP
+41,test,4, Radio,PROPN
+41,test,5,head,PROPN
+41,test,6,'s,PART
+41,test,7, albums,NOUN
+41,test,8, in,ADP
+41,test,9, the,DET
+41,test,10, format,NOUN
+41,test,11, {,PUNCT
+41,test,12,name,NOUN
+41,test,13,},PUNCT
+41,test,14, -,PUNCT
+41,test,15, {,PUNCT
+41,test,16,year,NOUN
+41,test,17,},PUNCT
+41,test,18, in,ADP
+41,test,19, a,DET
+41,test,20, sem,NOUN
+41,test,21,icolon,NOUN
+41,test,22, list,NOUN
+41,test,23,:\n\n,SPACE
+41,test,24,P,PROPN
+41,test,25,ablo,PROPN
+41,test,26, Honey,PROPN
+41,test,27, -,PUNCT
+41,test,28, ,SPACE
+41,test,29,199,NUM
+41,test,30,3,NUM
+41,test,31,;,PUNCT
+41,test,32, The,DET
+41,test,33, B,PROPN
+41,test,34,ends,PROPN
+41,test,35, -,PUNCT
+41,test,36, ,SPACE
+41,test,37,199,NUM
+41,test,38,5,NUM
+41,test,39,;,PUNCT
+41,test,40, OK,INTJ
+41,test,41, Computer,NOUN
+41,test,42, -,PUNCT
+41,test,43, ,SPACE
+41,test,44,199,NUM
+41,test,45,7,NUM
+41,test,46,;,PUNCT
+41,test,47, Kid,PROPN
+41,test,48, A,NOUN
+41,test,49, -,PUNCT
+41,test,50, ,SPACE
+41,test,51,200,NUM
+41,test,52,0,NUM
+41,test,53,;,PUNCT
+41,test,54, Am,PROPN
+41,test,55,nes,PROPN
+41,test,56,iac,PROPN
+41,test,57, -,PUNCT
+41,test,58, ,SPACE
+41,test,59,200,NUM
+41,test,60,1,NUM
+41,test,61,;,PUNCT
+41,test,62, H,NOUN
+41,test,63,ail,NOUN
+41,test,64, to,ADP
+41,test,65, the,DET
+41,test,66, Thief,NOUN
+41,test,67, -,PUNCT
+41,test,68, ,SPACE
+41,test,69,200,NUM
+41,test,70,3,NUM
+41,test,71,;,PUNCT
+41,test,72, In,ADP
+41,test,73, Rain,NOUN
+41,test,74,bows,NOUN
+41,test,75, -,SYM
+41,test,76, ,SPACE
+41,test,77,200,NUM
+41,test,78,7,NUM
+41,test,79,;,PUNCT
+41,test,80, The,DET
+41,test,81, King,NOUN
+41,test,82, of,ADP
+41,test,83, Lim,PROPN
+41,test,84,bs,PROPN
+41,test,85, -,PUNCT
+41,test,86, ,SPACE
+41,test,87,201,NUM
+41,test,88,1,NUM
+41,test,89,;,PUNCT
+41,test,90, A,DET
+41,test,91, Moon,PROPN
+41,test,92, Sh,PROPN
+41,test,93,aped,PROPN
+41,test,94, Pool,PROPN
+41,test,95, -,PUNCT
+41,test,96, ,SPACE
+41,test,97,201,NUM
+41,test,98,6,NUM
+41,test,99,\n\n,SPACE
+41,test,100,Note,NOUN
+41,test,101,:,PUNCT
+41,test,102, The,DET
+41,test,103, passage,NOUN
+41,test,104, does,AUX
+41,test,105, not,PART
+41,test,106, mention,VERB
+41,test,107, any,DET
+41,test,108, solo,ADJ
+41,test,109, albums,NOUN
+41,test,110, by,ADP
+41,test,111, individual,ADJ
+41,test,112, band,NOUN
+41,test,113, members,NOUN
+41,test,114,",",PUNCT
+41,test,115, only,ADV
+41,test,116, the,DET
+41,test,117, band,NOUN
+41,test,118,'s,PART
+41,test,119, collective,ADJ
+41,test,120, disc,NOUN
+41,test,121,ography,NOUN
+41,test,122,.,PUNCT
+42,test,0, on,ADP
+42,test,1, the,DET
+42,test,2, provided,VERB
+42,test,3, content,NOUN
+42,test,4,",",PUNCT
+42,test,5, the,DET
+42,test,6, risk,NOUN
+42,test,7, factors,NOUN
+42,test,8, for,ADP
+42,test,9, developing,VERB
+42,test,10, cardiovascular,ADJ
+42,test,11, diseases,NOUN
+42,test,12, with,ADP
+42,test,13, numbers,NOUN
+42,test,14, about,ADP
+42,test,15, their,PRON
+42,test,16, contribution,NOUN
+42,test,17, are,AUX
+42,test,18,:\n\n,SPACE
+42,test,19,1,X
+42,test,20,.,PUNCT
+42,test,21, High,ADJ
+42,test,22, blood,NOUN
+42,test,23, pressure,NOUN
+42,test,24, (,PUNCT
+42,test,25,13,NUM
+42,test,26,%)\n,NOUN
+42,test,27,2,X
+42,test,28,.,X
+42,test,29, Tobacco,NOUN
+42,test,30, (,PUNCT
+42,test,31,9,NUM
+42,test,32,%)\n,NOUN
+42,test,33,3,X
+42,test,34,.,X
+42,test,35, Diabetes,NOUN
+42,test,36, (,PUNCT
+42,test,37,6,NUM
+42,test,38,%)\n,NOUN
+42,test,39,4,X
+42,test,40,.,X
+42,test,41, Lack,NOUN
+42,test,42, of,ADP
+42,test,43, exercise,NOUN
+42,test,44, (,PUNCT
+42,test,45,6,NUM
+42,test,46,%)\n,NOUN
+42,test,47,5,NUM
+42,test,48,.,PUNCT
+42,test,49, Obesity,NOUN
+42,test,50, (,PUNCT
+42,test,51,5,NUM
+42,test,52,%)\n\n,SPACE
+42,test,53,These,DET
+42,test,54, risk,NOUN
+42,test,55, factors,NOUN
+42,test,56, are,AUX
+42,test,57, ranked,VERB
+42,test,58, by,ADP
+42,test,59, their,PRON
+42,test,60, relative,ADJ
+42,test,61, importance,NOUN
+42,test,62,",",PUNCT
+42,test,63, with,ADP
+42,test,64, high,ADJ
+42,test,65, blood,NOUN
+42,test,66, pressure,NOUN
+42,test,67, being,AUX
+42,test,68, the,DET
+42,test,69, most,ADV
+42,test,70, significant,ADJ
+42,test,71, contributor,NOUN
+42,test,72, to,ADP
+42,test,73, C,PROPN
+42,test,74,VD,PROPN
+42,test,75, deaths,NOUN
+42,test,76,",",PUNCT
+42,test,77, followed,VERB
+42,test,78, by,ADP
+42,test,79, tobacco,NOUN
+42,test,80, use,NOUN
+42,test,81,.,PUNCT
+43,test,0, epic,ADJ
+43,test,1, poem,NOUN
+43,test,2, that,PRON
+43,test,3, discussed,VERB
+43,test,4, the,DET
+43,test,5, Trojan,PROPN
+43,test,6, Horse,PROPN
+43,test,7, is,AUX
+43,test,8, the,DET
+43,test,9, A,PROPN
+43,test,10,ene,PROPN
+43,test,11,id,PROPN
+43,test,12, by,ADP
+43,test,13, Vir,PROPN
+43,test,14,gil,PROPN
+43,test,15,.,PUNCT
+44,test,0,ron,PROPN
+44,test,1,us,PROPN
+44,test,2,",",PUNCT
+44,test,3, R,PROPN
+44,test,4,hea,PROPN
+45,test,0, to,ADP
+45,test,1, the,DET
+45,test,2, provided,VERB
+45,test,3, content,NOUN
+45,test,4,",",PUNCT
+45,test,5, the,DET
+45,test,6, aspiring,VERB
+45,test,7, members,NOUN
+45,test,8, of,ADP
+45,test,9, NATO,PROPN
+45,test,10, are,AUX
+45,test,11,:\n\n,SPACE
+45,test,12,1,X
+45,test,13,.,PUNCT
+45,test,14, Bosnia,PROPN
+45,test,15, and,CCONJ
+45,test,16, Herz,PROPN
+45,test,17,egov,PROPN
+45,test,18,ina,PROPN
+45,test,19,\n,SPACE
+45,test,20,2,NUM
+45,test,21,.,PUNCT
+45,test,22, Georgia,PROPN
+45,test,23,\n,SPACE
+45,test,24,3,NUM
+45,test,25,.,PUNCT
+45,test,26, Sweden,PROPN
+45,test,27,\n,SPACE
+45,test,28,4,NUM
+45,test,29,.,PUNCT
+45,test,30, Ukraine,PROPN
+46,test,0,",",PUNCT
+46,test,1, Trump,PROPN
+46,test,2, lost,VERB
+46,test,3, the,DET
+46,test,4, ,SPACE
+46,test,5,202,NUM
+46,test,6,0,NUM
+46,test,7, presidential,ADJ
+46,test,8, election,NOUN
+46,test,9, to,ADP
+46,test,10, Joe,PROPN
+46,test,11, Biden,PROPN
+46,test,12,.,PUNCT
+47,test,0, and,CCONJ
+47,test,1, has,AUX
+47,test,2, played,VERB
+47,test,3, with,ADP
+47,test,4, many,ADJ
+47,test,5, famous,ADJ
+47,test,6, musicians,NOUN
+47,test,7,.,PUNCT
+47,test,8, He,PRON
+47,test,9, has,AUX
+47,test,10, played,VERB
+47,test,11, a,DET
+47,test,12, variety,NOUN
+47,test,13, of,ADP
+47,test,14, guitars,NOUN
+47,test,15,",",PUNCT
+47,test,16, but,CCONJ
+47,test,17, his,PRON
+47,test,18, main,ADJ
+47,test,19, guitar,NOUN
+47,test,20, is,AUX
+47,test,21, a,DET
+47,test,22, F,PROPN
+47,test,23,ender,PROPN
+47,test,24, Strat,PROPN
+47,test,25,oc,PROPN
+47,test,26,aster,PROPN
+47,test,27,.\n,PUNCT
+47,test,28,Y,PROPN
+47,test,29,ng,PROPN
+47,test,30,wie,PROPN
+47,test,31, M,PROPN
+47,test,32,alm,PROPN
+47,test,33,steen,PROPN
+47,test,34, (,PUNCT
+47,test,35,born,VERB
+47,test,36, ,SPACE
+47,test,37,196,NUM
+47,test,38,3,NUM
+47,test,39,"),",PUNCT
+47,test,40, a,DET
+47,test,41, Swedish,ADJ
+47,test,42, ne,ADJ
+47,test,43,oc,ADJ
+47,test,44,lass,ADJ
+47,test,45,ical,ADJ
+47,test,46, metal,NOUN
+47,test,47, guitarist,NOUN
+47,test,48,",",PUNCT
+47,test,49, has,AUX
+47,test,50, used,VERB
+47,test,51, a,DET
+47,test,52, variety,NOUN
+47,test,53, of,ADP
+47,test,54, guitars,NOUN
+47,test,55, throughout,ADP
+47,test,56, his,PRON
+47,test,57, career,NOUN
+47,test,58,",",PUNCT
+47,test,59, but,CCONJ
+47,test,60, his,PRON
+47,test,61, main,ADJ
+47,test,62, guitar,NOUN
+47,test,63, is,AUX
+47,test,64, a,DET
+47,test,65, F,PROPN
+47,test,66,ender,PROPN
+47,test,67, Strat,PROPN
+47,test,68,oc,PROPN
+47,test,69,aster,PROPN
+47,test,70,.,PUNCT
+47,test,71, He,PRON
+47,test,72, has,AUX
+47,test,73, also,ADV
+47,test,74, used,VERB
+47,test,75, a,DET
+47,test,76, custom,ADV
+47,test,77,-made,VERB
+47,test,78, Strat,NOUN
+47,test,79,oc,NOUN
+47,test,80,aster,NOUN
+47,test,81, with,ADP
+47,test,82, a,DET
+47,test,83, unique,ADJ
+47,test,84, design,NOUN
+47,test,85,.\n,PUNCT
+47,test,86,P,PROPN
+47,test,87,ete,PROPN
+47,test,88, Town,PROPN
+47,test,89,sh,PROPN
+47,test,90,end,PROPN
+47,test,91, (,PUNCT
+47,test,92,born,VERB
+47,test,93, ,SPACE
+47,test,94,194,NUM
+47,test,95,5,NUM
+47,test,96,"),",PUNCT
+47,test,97, lead,NOUN
+47,test,98, guitarist,NOUN
+47,test,99, and,CCONJ
+47,test,100, primary,ADJ
+47,test,101, songwriter,NOUN
+47,test,102, of,ADP
+47,test,103, The,DET
+47,test,104, Who,PRON
+47,test,105,",",PUNCT
+47,test,106, has,AUX
+47,test,107, used,VERB
+47,test,108, a,DET
+47,test,109, variety,NOUN
+47,test,110, of,ADP
+47,test,111, guitars,NOUN
+47,test,112, throughout,ADP
+47,test,113, his,PRON
+47,test,114, career,NOUN
+47,test,115,",",PUNCT
+47,test,116, but,CCONJ
+47,test,117, his,PRON
+47,test,118, main,ADJ
+47,test,119, guitar,NOUN
+47,test,120, is,AUX
+47,test,121, a,DET
+47,test,122, F,PROPN
+47,test,123,ender,PROPN
+47,test,124, Strat,PROPN
+47,test,125,oc,PROPN
+47,test,126,aster,PROPN
+47,test,127,.,PUNCT
+48,test,0,ia,PROPN
+48,test,1,ol,PROPN
+48,test,2,ong,PROPN
+48,test,3,bao,PROPN
+48,test,4, originated,VERB
+48,test,5, from,ADP
+48,test,6, Chang,PROPN
+48,test,7,zhou,PROPN
+48,test,8,",",PUNCT
+48,test,9, Jiang,PROPN
+48,test,10,su,PROPN
+48,test,11, province,NOUN
+48,test,12,",",PUNCT
+48,test,13, by,ADP
+48,test,14, Wan,PROPN
+48,test,15, H,PROPN
+48,test,16,ua,PROPN
+48,test,17, Tea,PROPN
+48,test,18, House,PROPN
+48,test,19, in,ADP
+48,test,20, the,DET
+48,test,21, years,NOUN
+48,test,22, of,ADP
+48,test,23, Da,PROPN
+48,test,24,og,PROPN
+48,test,25,uang,PROPN
+48,test,26, Emperor,PROPN
+48,test,27, (,PUNCT
+48,test,28,182,NUM
+48,test,29,0,NUM
+48,test,30, to,ADP
+48,test,31, ,SPACE
+48,test,32,185,NUM
+48,test,33,0,NUM
+48,test,34,).,PUNCT
+48,test,35, As,ADP
+48,test,36, for,ADP
+48,test,37, key,ADJ
+48,test,38, types,NOUN
+48,test,39,",",PUNCT
+48,test,40, there,PRON
+48,test,41, are,VERB
+48,test,42,:\n\n,SPACE
+48,test,43,*,PUNCT
+48,test,44, Shanghai,PROPN
+48,test,45,-style,NOUN
+48,test,46, x,PROPN
+48,test,47,ia,PROPN
+48,test,48,ol,PROPN
+48,test,49,ong,PROPN
+48,test,50,bao,PROPN
+48,test,51,",",PUNCT
+48,test,52, which,PRON
+48,test,53, originated,VERB
+48,test,54, in,ADP
+48,test,55, Nan,PROPN
+48,test,56,xi,PROPN
+48,test,57,ang,PROPN
+48,test,58,",",PUNCT
+48,test,59, a,DET
+48,test,60, neighboring,NOUN
+48,test,61, village,NOUN
+48,test,62, of,ADP
+48,test,63, Shanghai,PROPN
+48,test,64,\n,SPACE
+48,test,65,*,PROPN
+48,test,66, Suz,PROPN
+48,test,67,hou,PROPN
+48,test,68, and,CCONJ
+48,test,69, W,PROPN
+48,test,70,ux,PROPN
+48,test,71,i,PROPN
+48,test,72, styles,NOUN
+48,test,73,",",PUNCT
+48,test,74, which,PRON
+48,test,75, are,AUX
+48,test,76, larger,ADJ
+48,test,77, and,CCONJ
+48,test,78, have,VERB
+48,test,79, swe,ADJ
+48,test,80,eter,ADJ
+48,test,81, fill,NOUN
+48,test,82,ings,NOUN
+48,test,83,\n,SPACE
+48,test,84,*,PUNCT
+48,test,85, Nan,PROPN
+48,test,86,jing,PROPN
+48,test,87, style,NOUN
+48,test,88,",",PUNCT
+48,test,89, which,PRON
+48,test,90, is,AUX
+48,test,91, smaller,ADJ
+48,test,92, with,ADP
+48,test,93, an,DET
+48,test,94, almost,ADV
+48,test,95, translucent,ADJ
+48,test,96, skin,NOUN
+48,test,97, and,CCONJ
+48,test,98, less,ADJ
+48,test,99, meat,NOUN
+49,test,0, is,AUX
+49,test,1, a,DET
+49,test,2, brief,ADJ
+49,test,3, summary,NOUN
+49,test,4, of,ADP
+49,test,5, the,DET
+49,test,6, page,NOUN
+49,test,7,:\n\n,SPACE
+49,test,8,The,DET
+49,test,9, Salvation,PROPN
+49,test,10, Army,PROPN
+49,test,11, is,AUX
+49,test,12, a,DET
+49,test,13, Protestant,ADJ
+49,test,14, Christian,ADJ
+49,test,15, church,NOUN
+49,test,16, and,CCONJ
+49,test,17, international,ADJ
+49,test,18, charitable,ADJ
+49,test,19, organization,NOUN
+49,test,20, founded,VERB
+49,test,21, in,ADP
+49,test,22, ,SPACE
+49,test,23,186,NUM
+49,test,24,5,NUM
+49,test,25, by,ADP
+49,test,26, William,PROPN
+49,test,27, and,CCONJ
+49,test,28, Catherine,PROPN
+49,test,29, Booth,PROPN
+49,test,30, in,ADP
+49,test,31, London,PROPN
+49,test,32,",",PUNCT
+49,test,33, England,PROPN
+49,test,34,.,PUNCT
+49,test,35, It,PRON
+49,test,36, has,VERB
+49,test,37, over,ADP
+49,test,38, ,SPACE
+49,test,39,1,NUM
+49,test,40,.,NUM
+49,test,41,7,NUM
+49,test,42, million,NUM
+49,test,43, members,NOUN
+49,test,44, worldwide,ADV
+49,test,45, and,CCONJ
+49,test,46, operates,VERB
+49,test,47, in,ADP
+49,test,48, ,SPACE
+49,test,49,133,NUM
+49,test,50, countries,NOUN
+49,test,51,",",PUNCT
+49,test,52, providing,VERB
+49,test,53, charity,NOUN
+49,test,54, shops,NOUN
+49,test,55,",",PUNCT
+49,test,56, shelters,NOUN
+49,test,57,",",PUNCT
+49,test,58, disaster,NOUN
+49,test,59, relief,NOUN
+49,test,60,",",PUNCT
+49,test,61, and,CCONJ
+49,test,62, humanitarian,ADJ
+49,test,63, aid,NOUN
+49,test,64,.,PUNCT
+49,test,65, The,DET
+49,test,66, organization,NOUN
+49,test,67,'s,PART
+49,test,68, theology,NOUN
+49,test,69, is,AUX
+49,test,70, derived,VERB
+49,test,71, from,ADP
+49,test,72, Method,PROPN
+49,test,73,ism,PROPN
+49,test,74, and,CCONJ
+49,test,75, is,AUX
+49,test,76, aligned,VERB
+49,test,77, with,ADP
+49,test,78, the,DET
+49,test,79, Wesley,ADJ
+49,test,80,an,ADJ
+49,test,81,-A,PUNCT
+49,test,82,r,ADJ
+49,test,83,min,ADJ
+49,test,84,ian,ADJ
+49,test,85, tradition,NOUN
+49,test,86,.,PUNCT
+49,test,87, The,DET
+49,test,88, Salvation,PROPN
+49,test,89, Army,PROPN
+49,test,90, is,AUX
+49,test,91, known,VERB
+49,test,92, for,ADP
+49,test,93, its,PRON
+49,test,94, use,NOUN
+49,test,95, of,ADP
+49,test,96, military,ADJ
+49,test,97,-style,NOUN
+49,test,98, ranks,NOUN
+49,test,99, and,CCONJ
+49,test,100, its,PRON
+49,test,101, focus,NOUN
+49,test,102, on,ADP
+49,test,103, meeting,VERB
+49,test,104, the,DET
+49,test,105, physical,ADJ
+49,test,106, and,CCONJ
+49,test,107, spiritual,ADJ
+49,test,108, needs,NOUN
+49,test,109, of,ADP
+49,test,110, the,DET
+49,test,111, poor,ADJ
+49,test,112,",",PUNCT
+49,test,113, dest,ADJ
+49,test,114,it,ADJ
+49,test,115,ute,ADJ
+49,test,116,",",PUNCT
+49,test,117, and,CCONJ
+49,test,118, hungry,ADJ
+49,test,119,.\n\n,SPACE
+49,test,120,As,ADP
+49,test,121, for,ADP
+49,test,122, the,DET
+49,test,123, traffic,NOUN
+49,test,124, drawn,VERB
+49,test,125, to,ADP
+49,test,126, this,DET
+49,test,127, page,NOUN
+49,test,128, from,ADP
+49,test,129, around,ADP
+49,test,130, the,DET
+49,test,131, world,NOUN
+49,test,132,",",PUNCT
+49,test,133, I,PRON
+49,test,134, was,AUX
+49,test,135, unable,ADJ
+49,test,136, to,PART
+49,test,137, find,VERB
+49,test,138, any,DET
+49,test,139, information,NOUN
+49,test,140, on,ADP
+49,test,141, the,DET
+49,test,142, specific,ADJ
+49,test,143, regions,NOUN
+49,test,144, or,CCONJ
+49,test,145, numbers,NOUN
+49,test,146, of,ADP
+49,test,147, visitors,NOUN
+49,test,148, to,ADP
+49,test,149, this,DET
+49,test,150, page,NOUN
+49,test,151,.,PUNCT
+49,test,152, The,DET
+49,test,153, provided,VERB
+49,test,154, content,NOUN
+49,test,155, does,AUX
+49,test,156, not,PART
+49,test,157, contain,VERB
+49,test,158, any,DET
+49,test,159, data,NOUN
+49,test,160, on,ADP
+49,test,161, website,NOUN
+49,test,162, analytics,NOUN
+49,test,163, or,CCONJ
+49,test,164, traffic,NOUN
+49,test,165, statistics,NOUN
+49,test,166,.,PUNCT
+50,test,0, Weiss,PROPN
+50,test,1, was,AUX
+50,test,2, at,ADP
+50,test,3, the,DET
+50,test,4, University,PROPN
+50,test,5, of,ADP
+50,test,6, D,PROPN
+50,test,7,ij,PROPN
+50,test,8,on,PROPN
+50,test,9, for,ADP
+50,test,10, ,SPACE
+50,test,11,1,NUM
+50,test,12, year,NOUN
+50,test,13,",",PUNCT
+50,test,14, from,ADP
+50,test,15, ,SPACE
+50,test,16,188,NUM
+50,test,17,1,NUM
+50,test,18, to,ADP
+50,test,19, ,SPACE
+50,test,20,188,NUM
+50,test,21,2,NUM
+50,test,22,",",PUNCT
+50,test,23, before,ADP
+50,test,24, moving,VERB
+50,test,25, to,ADP
+50,test,26, the,DET
+50,test,27, University,PROPN
+50,test,28, of,ADP
+50,test,29, Paris,PROPN
+50,test,30,.,PUNCT
+51,test,0, to,ADP
+51,test,1, the,DET
+51,test,2, provided,VERB
+51,test,3, text,NOUN
+51,test,4,",",PUNCT
+51,test,5, Mush,PROPN
+51,test,6,ul,PROPN
+51,test,7,at,PROPN
+51,test,8,ub,PROPN
+51,test,9,bee,PROPN
+51,test,10, signed,VERB
+51,test,11, the,DET
+51,test,12, Treaty,PROPN
+51,test,13, of,ADP
+51,test,14, Dancing,PROPN
+51,test,15, Rabbit,PROPN
+51,test,16, Creek,PROPN
+51,test,17, on,ADP
+51,test,18, September,PROPN
+51,test,19, ,SPACE
+51,test,20,26,NUM
+51,test,21,",",PUNCT
+51,test,22, ,SPACE
+51,test,23,183,NUM
+51,test,24,0,NUM
+51,test,25,.,PUNCT
+52,test,0, on,ADP
+52,test,1, the,DET
+52,test,2, provided,VERB
+52,test,3, content,NOUN
+52,test,4,",",PUNCT
+52,test,5, here,ADV
+52,test,6, are,AUX
+52,test,7, the,DET
+52,test,8, answers,NOUN
+52,test,9, to,ADP
+52,test,10, your,PRON
+52,test,11, questions,NOUN
+52,test,12,:\n\n,SPACE
+52,test,13,*,PUNCT
+52,test,14, What,PRON
+52,test,15, is,AUX
+52,test,16, she,PRON
+52,test,17, famous,ADJ
+52,test,18, from,ADP
+52,test,19,:,PUNCT
+52,test,20, She,PRON
+52,test,21, is,AUX
+52,test,22, famous,ADJ
+52,test,23, from,ADP
+52,test,24, starring,VERB
+52,test,25, on,ADP
+52,test,26, the,DET
+52,test,27, reality,NOUN
+52,test,28, television,NOUN
+52,test,29, series,NOUN
+52,test,30, The,DET
+52,test,31, Real,ADJ
+52,test,32, House,NOUN
+52,test,33,wives,NOUN
+52,test,34, of,ADP
+52,test,35, Salt,PROPN
+52,test,36, Lake,PROPN
+52,test,37, City,PROPN
+52,test,38,.\n,PUNCT
+52,test,39,*,PUNCT
+52,test,40, When,SCONJ
+52,test,41, was,AUX
+52,test,42, she,PRON
+52,test,43, crim,ADV
+52,test,44,inally,ADV
+52,test,45, charged,VERB
+52,test,46,:,PUNCT
+52,test,47, She,PRON
+52,test,48, was,AUX
+52,test,49, crim,ADV
+52,test,50,inally,ADV
+52,test,51, charged,VERB
+52,test,52, in,ADP
+52,test,53, March,PROPN
+52,test,54, ,SPACE
+52,test,55,202,NUM
+52,test,56,1,NUM
+52,test,57,.\n,PUNCT
+52,test,58,*,PUNCT
+52,test,59, What,PRON
+52,test,60, was,AUX
+52,test,61, the,DET
+52,test,62, verdict,NOUN
+52,test,63,:,PUNCT
+52,test,64, She,PRON
+52,test,65, pleaded,VERB
+52,test,66, guilty,ADJ
+52,test,67, to,ADP
+52,test,68, conspiracy,NOUN
+52,test,69, to,PART
+52,test,70, commit,VERB
+52,test,71, wire,NOUN
+52,test,72, fraud,NOUN
+52,test,73, in,ADP
+52,test,74, July,PROPN
+52,test,75, ,SPACE
+52,test,76,202,NUM
+52,test,77,2,NUM
+52,test,78,.\n,PUNCT
+52,test,79,*,PUNCT
+52,test,80, When,SCONJ
+52,test,81, was,AUX
+52,test,82, she,PRON
+52,test,83, sentenced,VERB
+52,test,84,:,PUNCT
+52,test,85, She,PRON
+52,test,86, was,AUX
+52,test,87, sentenced,VERB
+52,test,88, in,ADP
+52,test,89, January,PROPN
+52,test,90, ,SPACE
+52,test,91,202,NUM
+52,test,92,3,NUM
+52,test,93, to,ADP
+52,test,94, six,NUM
+52,test,95,-and,CCONJ
+52,test,96,-a,PUNCT
+52,test,97,-half,NOUN
+52,test,98, years,NOUN
+52,test,99, in,ADP
+52,test,100, prison,NOUN
+52,test,101,.,PUNCT
+53,test,0, alias,NOUN
+53,test,1, of,ADP
+53,test,2, the,DET
+53,test,3, Tesla,PROPN
+53,test,4, bot,NOUN
+53,test,5, is,AUX
+53,test,6, Optim,PROPN
+53,test,7,us,PROPN
+53,test,8,.,PUNCT
+54,test,0,ernet,PROPN
+54,test,1, Sau,PROPN
+54,test,2,v,PROPN
+54,test,3,ignon,PROPN
+54,test,4, is,AUX
+54,test,5, one,NUM
+54,test,6, of,ADP
+54,test,7, the,DET
+54,test,8, world,NOUN
+54,test,9,'s,PART
+54,test,10, most,ADV
+54,test,11, widely,ADV
+54,test,12, recognized,VERB
+54,test,13, red,ADJ
+54,test,14, wine,NOUN
+54,test,15, grape,NOUN
+54,test,16, varieties,NOUN
+54,test,17,.,PUNCT
+55,test,0, to,ADP
+55,test,1, the,DET
+55,test,2, provided,VERB
+55,test,3, text,NOUN
+55,test,4,",",PUNCT
+55,test,5, O,PROPN
+55,test,6,PEC,PROPN
+55,test,7, was,AUX
+55,test,8, founded,VERB
+55,test,9, on,ADP
+55,test,10, September,PROPN
+55,test,11, ,SPACE
+55,test,12,14,NUM
+55,test,13,",",PUNCT
+55,test,14, ,SPACE
+55,test,15,196,NUM
+55,test,16,0,NUM
+55,test,17,",",PUNCT
+55,test,18, in,ADP
+55,test,19, Baghdad,PROPN
+55,test,20,.,PUNCT
+55,test,21, Econom,NOUN
+55,test,22,ists,NOUN
+55,test,23, describe,VERB
+55,test,24, O,PROPN
+55,test,25,PEC,PROPN
+55,test,26,'s,PART
+55,test,27, power,NOUN
+55,test,28, over,ADP
+55,test,29, oil,NOUN
+55,test,30, markets,NOUN
+55,test,31, as,ADP
+55,test,32, a,DET
+55,test,33, textbook,NOUN
+55,test,34, example,NOUN
+55,test,35, of,ADP
+55,test,36, a,DET
+55,test,37, cartel,NOUN
+55,test,38, that,PRON
+55,test,39, cooper,VERB
+55,test,40,ates,VERB
+55,test,41, to,PART
+55,test,42, reduce,VERB
+55,test,43, market,NOUN
+55,test,44, competition,NOUN
+55,test,45,",",PUNCT
+55,test,46, with,ADP
+55,test,47, its,PRON
+55,test,48, decisions,NOUN
+55,test,49, protected,VERB
+55,test,50, by,ADP
+55,test,51, the,DET
+55,test,52, doctrine,NOUN
+55,test,53, of,ADP
+55,test,54, state,NOUN
+55,test,55, immunity,NOUN
+55,test,56, under,ADP
+55,test,57, international,ADJ
+55,test,58, law,NOUN
+55,test,59,.,PUNCT
+56,test,0, to,ADP
+56,test,1, the,DET
+56,test,2, given,VERB
+56,test,3, paragraph,NOUN
+56,test,4,",",PUNCT
+56,test,5, there,PRON
+56,test,6, are,VERB
+56,test,7, ,SPACE
+56,test,8,3,NUM
+56,test,9, public,ADJ
+56,test,10, high,ADJ
+56,test,11, schools,NOUN
+56,test,12, in,ADP
+56,test,13, Arlington,PROPN
+56,test,14,",",PUNCT
+56,test,15, Virginia,PROPN
+56,test,16,:,PUNCT
+56,test,17, Wake,PROPN
+56,test,18,field,PROPN
+56,test,19, High,PROPN
+56,test,20, School,PROPN
+56,test,21,",",PUNCT
+56,test,22, Washington,PROPN
+56,test,23,-L,PUNCT
+56,test,24,ib,PROPN
+56,test,25,erty,PROPN
+56,test,26, High,PROPN
+56,test,27, School,PROPN
+56,test,28,",",PUNCT
+56,test,29, and,CCONJ
+56,test,30, York,PROPN
+56,test,31,town,PROPN
+56,test,32, High,PROPN
+56,test,33, School,PROPN
+56,test,34,.,PUNCT
+57,test,0, Flex,PROPN
+57,test,1, Computer,PROPN
+57,test,2, System,PROPN
+57,test,3, was,AUX
+57,test,4, created,VERB
+57,test,5, for,ADP
+57,test,6, the,DET
+57,test,7, safe,ADJ
+57,test,8, and,CCONJ
+57,test,9, efficient,ADJ
+57,test,10, implementation,NOUN
+57,test,11, of,ADP
+57,test,12, strongly,ADV
+57,test,13, typed,VERB
+57,test,14, procedures,NOUN
+57,test,15,.,PUNCT
+58,test,0, Black,PROPN
+58,test,1, Sea,PROPN
+58,test,2, is,AUX
+58,test,3, located,VERB
+58,test,4, between,ADP
+58,test,5, Europe,PROPN
+58,test,6, and,CCONJ
+58,test,7, Asia,PROPN
+58,test,8,",",PUNCT
+58,test,9, east,ADV
+58,test,10, of,ADP
+58,test,11, the,DET
+58,test,12, Balk,PROPN
+58,test,13,ans,PROPN
+58,test,14,",",PUNCT
+58,test,15, south,ADV
+58,test,16, of,ADP
+58,test,17, the,DET
+58,test,18, East,PROPN
+58,test,19, European,PROPN
+58,test,20, Plain,PROPN
+58,test,21,",",PUNCT
+58,test,22, west,NOUN
+58,test,23, of,ADP
+58,test,24, the,DET
+58,test,25, Caucas,PROPN
+58,test,26,us,PROPN
+58,test,27,",",PUNCT
+58,test,28, and,CCONJ
+58,test,29, north,NOUN
+58,test,30, of,ADP
+58,test,31, Anat,PROPN
+58,test,32,olia,PROPN
+58,test,33,.,PUNCT
+59,test,0, women,NOUN
+59,test,1,'s,PART
+59,test,2, individual,ADJ
+59,test,3, competition,NOUN
+59,test,4, was,AUX
+59,test,5, held,VERB
+59,test,6, for,ADP
+59,test,7, ,SPACE
+59,test,8,4,NUM
+59,test,9, days,NOUN
+59,test,10,",",PUNCT
+59,test,11, from,ADP
+59,test,12, August,PROPN
+59,test,13, ,SPACE
+59,test,14,23,NUM
+59,test,15, to,ADP
+59,test,16, August,PROPN
+59,test,17, ,SPACE
+59,test,18,26,NUM
+59,test,19,.,PUNCT
+60,test,0, to,ADP
+60,test,1, the,DET
+60,test,2, provided,VERB
+60,test,3, text,NOUN
+60,test,4,",",PUNCT
+60,test,5, here,ADV
+60,test,6, are,AUX
+60,test,7, the,DET
+60,test,8, answers,NOUN
+60,test,9, to,ADP
+60,test,10, your,PRON
+60,test,11, questions,NOUN
+60,test,12,:\n\n,SPACE
+60,test,13,*,PUNCT
+60,test,14, How,SCONJ
+60,test,15, many,ADJ
+60,test,16, people,NOUN
+60,test,17, live,VERB
+60,test,18, there,ADV
+60,test,19,?,PUNCT
+60,test,20, The,DET
+60,test,21, village,NOUN
+60,test,22, has,VERB
+60,test,23, a,DET
+60,test,24, population,NOUN
+60,test,25, of,ADP
+60,test,26, ,SPACE
+60,test,27,355,NUM
+60,test,28, inhabitants,NOUN
+60,test,29,",",PUNCT
+60,test,30, according,VERB
+60,test,31, to,ADP
+60,test,32, the,DET
+60,test,33, ,SPACE
+60,test,34,200,NUM
+60,test,35,5,NUM
+60,test,36, census,NOUN
+60,test,37,.\n,PUNCT
+60,test,38,*,PUNCT
+60,test,39, Where,SCONJ
+60,test,40, is,AUX
+60,test,41, it,PRON
+60,test,42, located,VERB
+60,test,43,?,PUNCT
+60,test,44, Pam,PROPN
+60,test,45,pane,PROPN
+60,test,46,ira,PROPN
+60,test,47, is,AUX
+60,test,48, located,VERB
+60,test,49, in,ADP
+60,test,50, the,DET
+60,test,51, province,NOUN
+60,test,52, of,ADP
+60,test,53, Gran,PROPN
+60,test,54,ada,PROPN
+60,test,55,",",PUNCT
+60,test,56, Spain,PROPN
+60,test,57,",",PUNCT
+60,test,58, in,ADP
+60,test,59, the,DET
+60,test,60, Al,PROPN
+60,test,61,pu,PROPN
+60,test,62,j,PROPN
+60,test,63,arr,PROPN
+60,test,64,as,PROPN
+60,test,65, region,NOUN
+60,test,66,",",PUNCT
+60,test,67, and,CCONJ
+60,test,68, is,AUX
+60,test,69, one,NUM
+60,test,70, of,ADP
+60,test,71, three,NUM
+60,test,72, mountain,NOUN
+60,test,73, villages,NOUN
+60,test,74, of,ADP
+60,test,75, the,DET
+60,test,76, Barr,PROPN
+60,test,77,anco,PROPN
+60,test,78, de,PROPN
+60,test,79, Po,PROPN
+60,test,80,que,PROPN
+60,test,81,ira,PROPN
+60,test,82,.\n,PUNCT
+60,test,83,*,PUNCT
+60,test,84, Its,PRON
+60,test,85, elevation,NOUN
+60,test,86, above,ADP
+60,test,87, sea,NOUN
+60,test,88, level,NOUN
+60,test,89,?,PUNCT
+60,test,90, The,DET
+60,test,91, village,NOUN
+60,test,92, is,AUX
+60,test,93, located,VERB
+60,test,94, at,ADP
+60,test,95, about,ADV
+60,test,96, ,SPACE
+60,test,97,106,NUM
+60,test,98,0,NUM
+60,test,99, metres,NOUN
+60,test,100, above,ADP
+60,test,101, sea,NOUN
+60,test,102, level,NOUN
+60,test,103,.,PUNCT
+61,test,0, to,PART
+61,test,1, answer,VERB
+61,test,2, based,VERB
+61,test,3, on,ADP
+61,test,4, given,VERB
+61,test,5, content,NOUN
+61,test,6,.,PUNCT
+62,test,0, to,ADP
+62,test,1, the,DET
+62,test,2, given,VERB
+62,test,3, content,NOUN
+62,test,4,",",PUNCT
+62,test,5, Jimmy,PROPN
+62,test,6, Carter,PROPN
+62,test,7, attended,VERB
+62,test,8, Georgia,PROPN
+62,test,9, South,PROPN
+62,test,10,western,PROPN
+62,test,11, College,PROPN
+62,test,12, and,CCONJ
+62,test,13, the,DET
+62,test,14, Georgia,PROPN
+62,test,15, Institute,PROPN
+62,test,16, of,ADP
+62,test,17, Technology,PROPN
+62,test,18, before,ADP
+62,test,19, attending,VERB
+62,test,20, the,DET
+62,test,21, United,PROPN
+62,test,22, States,PROPN
+62,test,23, Naval,PROPN
+62,test,24, Academy,PROPN
+62,test,25,.,PUNCT
+63,test,0, directors,NOUN
+63,test,1, of,ADP
+63,test,2," """,PUNCT
+63,test,3,Our,PRON
+63,test,4, War,NOUN
+63,test,5,"""",PUNCT
+63,test,6, are,AUX
+63,test,7, Bruno,PROPN
+63,test,8, Ch,PROPN
+63,test,9,iar,PROPN
+63,test,10,av,PROPN
+63,test,11,all,PROPN
+63,test,12,oti,PROPN
+63,test,13,",",PUNCT
+63,test,14, Cl,PROPN
+63,test,15,audio,PROPN
+63,test,16, J,PROPN
+63,test,17,amp,PROPN
+63,test,18,ag,PROPN
+63,test,19,lia,PROPN
+63,test,20,",",PUNCT
+63,test,21, and,CCONJ
+63,test,22, Bened,PROPN
+63,test,23,etta,PROPN
+63,test,24, Arg,PROPN
+63,test,25,ent,PROPN
+63,test,26,ieri,PROPN
+63,test,27,.,PUNCT
+64,test,0, to,ADP
+64,test,1, the,DET
+64,test,2, provided,VERB
+64,test,3, content,NOUN
+64,test,4,",",PUNCT
+64,test,5, the,DET
+64,test,6, features,NOUN
+64,test,7, offered,VERB
+64,test,8, by,ADP
+64,test,9, GitHub,PROPN
+64,test,10, Cop,PROPN
+64,test,11,ilot,PROPN
+64,test,12, include,VERB
+64,test,13,:\n\n,SPACE
+64,test,14,*,PUNCT
+64,test,15, Generating,VERB
+64,test,16, solution,NOUN
+64,test,17, code,NOUN
+64,test,18, for,ADP
+64,test,19, programming,NOUN
+64,test,20, problems,NOUN
+64,test,21, in,ADP
+64,test,22, natural,ADJ
+64,test,23, language,NOUN
+64,test,24,\n,SPACE
+64,test,25,*,PUNCT
+64,test,26, Des,VERB
+64,test,27,cribing,VERB
+64,test,28, input,NOUN
+64,test,29, code,NOUN
+64,test,30, in,ADP
+64,test,31, English,PROPN
+64,test,32,\n,SPACE
+64,test,33,*,PUNCT
+64,test,34, Trans,VERB
+64,test,35,l,VERB
+64,test,36,ating,VERB
+64,test,37, code,NOUN
+64,test,38, between,ADP
+64,test,39, programming,NOUN
+64,test,40, languages,NOUN
+64,test,41,\n,SPACE
+64,test,42,*,PUNCT
+64,test,43, Con,VERB
+64,test,44,verting,VERB
+64,test,45, code,NOUN
+64,test,46, comments,NOUN
+64,test,47, to,ADP
+64,test,48, runnable,ADJ
+64,test,49, code,NOUN
+64,test,50,\n,SPACE
+64,test,51,*,PUNCT
+64,test,52, Aut,ADJ
+64,test,53,ocomplete,ADJ
+64,test,54, for,ADP
+64,test,55,:\n,PUNCT
+64,test,56,	,SPACE
+64,test,57,+,CCONJ
+64,test,58, Ch,NOUN
+64,test,59,unks,NOUN
+64,test,60, of,ADP
+64,test,61, code,NOUN
+64,test,62,\n,SPACE
+64,test,63,	,SPACE
+64,test,64,+,CCONJ
+64,test,65, Rep,ADJ
+64,test,66,et,ADJ
+64,test,67,itive,ADJ
+64,test,68, sections,NOUN
+64,test,69, of,ADP
+64,test,70, code,NOUN
+64,test,71,\n,SPACE
+64,test,72,	,SPACE
+64,test,73,+,CCONJ
+64,test,74, Entire,ADJ
+64,test,75, methods,NOUN
+64,test,76, and,CCONJ
+64,test,77,/or,CCONJ
+64,test,78, functions,NOUN
+65,test,0, to,ADP
+65,test,1, the,DET
+65,test,2, provided,VERB
+65,test,3, text,NOUN
+65,test,4,",",PUNCT
+65,test,5, Grand,PROPN
+65,test,6,-L,PUNCT
+65,test,7,ah,PROPN
+65,test,8,ou,PROPN
+65,test,9, Department,PROPN
+65,test,10, became,VERB
+65,test,11, part,NOUN
+65,test,12, of,ADP
+65,test,13, Lag,PROPN
+65,test,14,unes,PROPN
+65,test,15, District,PROPN
+65,test,16, in,ADP
+65,test,17, ,SPACE
+65,test,18,201,NUM
+65,test,19,1,NUM
+65,test,20,.,PUNCT
+66,test,0,aur,PROPN
+66,test,1,ice,PROPN
+66,test,2, Gar,PROPN
+66,test,3,in,PROPN
+66,test,4, won,VERB
+66,test,5, the,DET
+66,test,6, first,ADJ
+66,test,7, Tour,PROPN
+66,test,8, de,X
+66,test,9, France,PROPN
+66,test,10,.,PUNCT
+67,test,0, St,PROPN
+67,test,1,ade,PROPN
+67,test,2, Louis,PROPN
+67,test,3,-II,PROPN
+67,test,4, is,AUX
+67,test,5, located,VERB
+67,test,6, in,ADP
+67,test,7, the,DET
+67,test,8, Font,PROPN
+67,test,9,vie,PROPN
+67,test,10,ille,PROPN
+67,test,11, district,NOUN
+67,test,12, of,ADP
+67,test,13, Monaco,PROPN
+67,test,14,.,PUNCT
+68,test,0, Ryder,PROPN
+68,test,1, Cup,PROPN
+68,test,2, is,AUX
+68,test,3, named,VERB
+68,test,4, after,ADP
+68,test,5, the,DET
+68,test,6, English,ADJ
+68,test,7, businessman,NOUN
+68,test,8, Samuel,PROPN
+68,test,9, Ryder,PROPN
+68,test,10, who,PRON
+68,test,11, donated,VERB
+68,test,12, the,DET
+68,test,13, trophy,NOUN
+68,test,14,.,PUNCT
+69,test,0, generate,VERB
+69,test,1, the,DET
+69,test,2, wave,NOUN
+69,test,3,",",PUNCT
+69,test,4, a,DET
+69,test,5, boat,NOUN
+69,test,6, is,AUX
+69,test,7, needed,VERB
+69,test,8,.,PUNCT
+70,test,0, to,ADP
+70,test,1, the,DET
+70,test,2, provided,VERB
+70,test,3, text,NOUN
+70,test,4,",",PUNCT
+70,test,5, David,PROPN
+70,test,6, Allan,PROPN
+70,test,7, Farr,PROPN
+70,test,8,ish,PROPN
+70,test,9, played,VERB
+70,test,10, ,SPACE
+70,test,11,430,NUM
+70,test,12, games,NOUN
+70,test,13, in,ADP
+70,test,14, the,DET
+70,test,15, NHL,PROPN
+70,test,16,.,PUNCT
+71,test,0, to,ADP
+71,test,1, the,DET
+71,test,2, provided,VERB
+71,test,3, text,NOUN
+71,test,4,",",PUNCT
+71,test,5, M,PROPN
+71,test,6,ikel,PROPN
+71,test,7, Art,PROPN
+71,test,8,et,PROPN
+71,test,9,xe,PROPN
+71,test,10, G,PROPN
+71,test,11,uez,PROPN
+71,test,12,ur,PROPN
+71,test,13,aga,PROPN
+71,test,14, turned,VERB
+71,test,15, professional,ADJ
+71,test,16, in,ADP
+71,test,17, ,SPACE
+71,test,18,199,NUM
+71,test,19,9,NUM
+71,test,20,.,PUNCT
+71,test,21, His,PRON
+71,test,22, biggest,ADJ
+71,test,23, wins,NOUN
+71,test,24, are,AUX
+71,test,25,:\n\n,SPACE
+71,test,26,*,PUNCT
+71,test,27, Overall,ADJ
+71,test,28, victory,NOUN
+71,test,29, in,ADP
+71,test,30, the,DET
+71,test,31, GP,PROPN
+71,test,32, J,PROPN
+71,test,33,orn,PROPN
+71,test,34,al,PROPN
+71,test,35, de,X
+71,test,36, Not,PROPN
+71,test,37,icias,PROPN
+71,test,38, in,ADP
+71,test,39, ,SPACE
+71,test,40,200,NUM
+71,test,41,0,NUM
+71,test,42,\n,SPACE
+71,test,43,*,PUNCT
+71,test,44, Stage,NOUN
+71,test,45, victory,NOUN
+71,test,46, in,ADP
+71,test,47, the,DET
+71,test,48, ,SPACE
+71,test,49,200,NUM
+71,test,50,1,NUM
+71,test,51, V,PROPN
+71,test,52,uel,PROPN
+71,test,53,ta,PROPN
+71,test,54, a,DET
+71,test,55, And,PROPN
+71,test,56,al,PROPN
+71,test,57,uc,PROPN
+71,test,58,ía,PROPN
+71,test,59,\n,SPACE
+71,test,60,*,SYM
+71,test,61, Stage,NOUN
+71,test,62, victory,NOUN
+71,test,63, in,ADP
+71,test,64, the,DET
+71,test,65, ,SPACE
+71,test,66,200,NUM
+71,test,67,2,NUM
+71,test,68, Tro,PROPN
+71,test,69,fé,PROPN
+71,test,70,u,PROPN
+71,test,71, Jo,PROPN
+71,test,72,aqu,PROPN
+71,test,73,im,PROPN
+71,test,74, Ag,PROPN
+71,test,75,ost,PROPN
+71,test,76,inho,PROPN
+71,test,77,\n,SPACE
+71,test,78,*,PUNCT
+71,test,79, Stage,NOUN
+71,test,80, win,NOUN
+71,test,81, in,ADP
+71,test,82, the,DET
+71,test,83, V,PROPN
+71,test,84,uel,PROPN
+71,test,85,ta,PROPN
+71,test,86, a,DET
+71,test,87, Ast,PROPN
+71,test,88,ur,PROPN
+71,test,89,ias,PROPN
+71,test,90,\n,SPACE
+71,test,91,*,PUNCT
+71,test,92, S,NOUN
+71,test,93,prints,NOUN
+71,test,94, classification,NOUN
+71,test,95, in,ADP
+71,test,96, the,DET
+71,test,97, Tro,PROPN
+71,test,98,fé,PROPN
+71,test,99,u,PROPN
+71,test,100, Jo,PROPN
+71,test,101,aqu,PROPN
+71,test,102,im,PROPN
+71,test,103, Ag,PROPN
+71,test,104,ost,PROPN
+71,test,105,inho,PROPN
+73,test,0, John,PROPN
+73,test,1,stone,PROPN
+73,test,2, won,VERB
+73,test,3, the,DET
+73,test,4, J,PROPN
+73,test,5,ockey,PROPN
+73,test,6, Cup,PROPN
+73,test,7, on,ADP
+73,test,8, a,DET
+73,test,9, pony,NOUN
+73,test,10, named,VERB
+73,test,11, Ben,PROPN
+73,test,12,-y,PROPN
+73,test,13,-G,PUNCT
+73,test,14,loe,PROPN
+73,test,15, in,ADP
+73,test,16, ,SPACE
+73,test,17,190,NUM
+73,test,18,3,NUM
+73,test,19, and,CCONJ
+73,test,20, the,DET
+73,test,21, Professional,PROPN
+73,test,22, Cup,PROPN
+73,test,23, on,ADP
+73,test,24, a,DET
+73,test,25, pony,NOUN
+73,test,26, named,VERB
+73,test,27, Run,PROPN
+73,test,28,away,PROPN
+73,test,29, Girl,PROPN
+73,test,30, in,ADP
+73,test,31, ,SPACE
+73,test,32,190,NUM
+73,test,33,4,NUM
+73,test,34,.,PUNCT
+74,test,0,obby,PROPN
+74,test,1, Moore,PROPN
+74,test,2, was,AUX
+74,test,3, born,VERB
+74,test,4, on,ADP
+74,test,5, ,SPACE
+74,test,6,12,NUM
+74,test,7, April,PROPN
+74,test,8, ,SPACE
+74,test,9,194,NUM
+74,test,10,1,NUM
+74,test,11, and,CCONJ
+74,test,12, died,VERB
+74,test,13, on,ADP
+74,test,14, ,SPACE
+74,test,15,24,NUM
+74,test,16, February,PROPN
+74,test,17, ,SPACE
+74,test,18,199,NUM
+74,test,19,3,NUM
+74,test,20,.,PUNCT
+75,test,0, Rah,PROPN
+75,test,1,m,PROPN
+75,test,2, won,VERB
+75,test,3, the,DET
+75,test,4, Farmers,PROPN
+75,test,5, Insurance,PROPN
+75,test,6, Open,PROPN
+75,test,7, with,ADP
+75,test,8, a,DET
+75,test,9, ,SPACE
+75,test,10,60,NUM
+75,test,11,-foot,NOUN
+75,test,12, eagle,NOUN
+75,test,13, putt,NOUN
+75,test,14, on,ADP
+75,test,15, the,DET
+75,test,16, final,ADJ
+75,test,17, hole,NOUN
+75,test,18, to,PART
+75,test,19, notch,VERB
+75,test,20, his,PRON
+75,test,21, maiden,ADJ
+75,test,22, PGA,PROPN
+75,test,23, Tour,PROPN
+75,test,24, title,NOUN
+75,test,25,.,PUNCT
+76,test,0,enal,PROPN
+76,test,1, is,AUX
+76,test,2, known,VERB
+76,test,3, as,ADP
+76,test,4, The,DET
+76,test,5, Inv,PROPN
+76,test,6,inc,PROPN
+76,test,7,ibles,PROPN
+76,test,8, in,ADP
+76,test,9, English,PROPN
+76,test,10, football,NOUN
+76,test,11,.,PUNCT
+77,test,0,bra,PROPN
+77,test,1,h,PROPN
+77,test,2,ima,PROPN
+77,test,3, T,PROPN
+77,test,4,amba,PROPN
+77,test,5, is,AUX
+77,test,6, a,DET
+77,test,7, Sen,ADJ
+77,test,8,eg,ADJ
+77,test,9,ale,ADJ
+77,test,10,se,ADJ
+77,test,11, sprint,NOUN
+77,test,12,er,NOUN
+77,test,13,.,PUNCT
+78,test,0, to,ADP
+78,test,1, the,DET
+78,test,2, provided,VERB
+78,test,3, text,NOUN
+78,test,4,",",PUNCT
+78,test,5, Joseph,PROPN
+78,test,6, Charl,PROPN
+78,test,7,ton,PROPN
+78,test,8, played,VERB
+78,test,9, college,NOUN
+78,test,10, football,NOUN
+78,test,11, at,ADP
+78,test,12, South,PROPN
+78,test,13, Carolina,PROPN
+78,test,14,.,PUNCT
+79,test,0, ,SPACE
+79,test,1,149,ADJ
+79,test,2,th,ADJ
+79,test,3, Boat,PROPN
+79,test,4, Race,PROPN
+79,test,5, took,VERB
+79,test,6, place,NOUN
+79,test,7, on,ADP
+79,test,8, ,SPACE
+79,test,9,6,NUM
+79,test,10, April,PROPN
+79,test,11, ,SPACE
+79,test,12,200,NUM
+79,test,13,3,NUM
+79,test,14,.,PUNCT
+80,test,0, to,ADP
+80,test,1, the,DET
+80,test,2, passage,NOUN
+80,test,3,",",PUNCT
+80,test,4, Paras,PROPN
+80,test,5,ke,PROPN
+80,test,6,vi,PROPN
+80,test,7, competed,VERB
+80,test,8, in,ADP
+80,test,9, three,NUM
+80,test,10, Par,PROPN
+80,test,11,aly,PROPN
+80,test,12,mp,PROPN
+80,test,13,ics,PROPN
+80,test,14,.,PUNCT
+81,test,0, to,PART
+81,test,1, answer,VERB
+81,test,2, based,VERB
+81,test,3, on,ADP
+81,test,4, given,VERB
+81,test,5, content,NOUN
+81,test,6,.,PUNCT
+82,test,0, to,ADP
+82,test,1, the,DET
+82,test,2, provided,VERB
+82,test,3, content,NOUN
+82,test,4,",",PUNCT
+82,test,5, Randy,PROPN
+82,test,6, Cout,PROPN
+82,test,7,ure,PROPN
+82,test,8, is,AUX
+82,test,9, one,NUM
+82,test,10, of,ADP
+82,test,11, only,ADV
+82,test,12, ,SPACE
+82,test,13,2,NUM
+82,test,14, over,ADP
+82,test,15, the,DET
+82,test,16, age,NOUN
+82,test,17, of,ADP
+82,test,18, ,SPACE
+82,test,19,40,NUM
+82,test,20, to,PART
+82,test,21, have,AUX
+82,test,22, won,VERB
+82,test,23, a,DET
+82,test,24, UFC,PROPN
+82,test,25, championship,NOUN
+82,test,26, fight,NOUN
+82,test,27,",",PUNCT
+82,test,28, having,AUX
+82,test,29, done,VERB
+82,test,30, so,ADV
+82,test,31, four,NUM
+82,test,32, times,NOUN
+82,test,33,.,PUNCT
+83,test,0,WC,NOUN
+83,test,1,s,NOUN
+83,test,2, stands,VERB
+83,test,3, for,ADP
+83,test,4, Cycle,PROPN
+83,test,5, Messenger,PROPN
+83,test,6, World,PROPN
+83,test,7, Championships,PROPN
+83,test,8,.,PUNCT
+84,test,0, to,ADP
+84,test,1, the,DET
+84,test,2, provided,VERB
+84,test,3, text,NOUN
+84,test,4,",",PUNCT
+84,test,5, male,ADJ
+84,test,6, black,NOUN
+84,test,7,bucks,NOUN
+84,test,8, stand,VERB
+84,test,9, up,ADP
+84,test,10, to,ADP
+84,test,11, ,SPACE
+84,test,12,74,NUM
+84,test,13, to,ADP
+84,test,14, ,SPACE
+84,test,15,84,NUM
+84,test,16, cm,NOUN
+84,test,17, (,PUNCT
+84,test,18,29,NUM
+84,test,19, to,PART
+84,test,20, ,SPACE
+84,test,21,33,NUM
+84,test,22, in,ADP
+84,test,23,),PUNCT
+84,test,24, high,ADV
+84,test,25, at,ADP
+84,test,26, the,DET
+84,test,27, shoulder,NOUN
+84,test,28, and,CCONJ
+84,test,29, weigh,VERB
+84,test,30, ,SPACE
+84,test,31,20,PROPN
+84,test,32,–,PROPN
+84,test,33,57,PROPN
+84,test,34, kg,NOUN
+84,test,35, (,PUNCT
+84,test,36,44,PROPN
+84,test,37,–,PROPN
+84,test,38,126,PROPN
+84,test,39, lb,NUM
+84,test,40,"),",PUNCT
+84,test,41, with,ADP
+84,test,42, an,DET
+84,test,43, average,NOUN
+84,test,44, of,ADP
+84,test,45, ,SPACE
+84,test,46,38,NUM
+84,test,47, kg,NOUN
+84,test,48, (,PUNCT
+84,test,49,84,NUM
+84,test,50, lb,NUM
+84,test,51,).,PUNCT
+85,test,0, to,ADP
+85,test,1, the,DET
+85,test,2, given,VERB
+85,test,3, paragraph,NOUN
+85,test,4,",",PUNCT
+85,test,5, Lake,PROPN
+85,test,6, Michigan,PROPN
+85,test,7, ranks,VERB
+85,test,8, as,ADP
+85,test,9, the,DET
+85,test,10, second,ADV
+85,test,11,-largest,ADJ
+85,test,12, of,ADP
+85,test,13, the,DET
+85,test,14, Great,PROPN
+85,test,15, Lakes,PROPN
+85,test,16, by,ADP
+85,test,17, volume,NOUN
+85,test,18,.,PUNCT
+86,test,0, paragraph,NOUN
+86,test,1, explains,VERB
+86,test,2, that,SCONJ
+86,test,3, the,DET
+86,test,4, expression,NOUN
+86,test,5," """,PUNCT
+86,test,6,to,ADP
+86,test,7, mushroom,NOUN
+86,test,8,"""",PUNCT
+86,test,9, or,CCONJ
+86,test,10," """,PUNCT
+86,test,11,m,VERB
+86,test,12,ush,VERB
+86,test,13,room,VERB
+86,test,14,ing,VERB
+86,test,15,"""",PUNCT
+86,test,16, means,VERB
+86,test,17," """,PUNCT
+86,test,18,exp,VERB
+86,test,19,anding,VERB
+86,test,20, rapidly,ADV
+86,test,21, in,ADP
+86,test,22, size,NOUN
+86,test,23, or,CCONJ
+86,test,24, scope,NOUN
+86,test,25,""",",PUNCT
+86,test,26, which,PRON
+86,test,27, is,AUX
+86,test,28, related,VERB
+86,test,29, to,ADP
+86,test,30, the,DET
+86,test,31, rapid,ADJ
+86,test,32, growth,NOUN
+86,test,33, of,ADP
+86,test,34, mushrooms,NOUN
+86,test,35,.,PUNCT
+87,test,0, smallest,ADJ
+87,test,1, bird,NOUN
+87,test,2, is,AUX
+87,test,3, the,DET
+87,test,4, bee,PROPN
+87,test,5, humming,PROPN
+87,test,6,bird,PROPN
+87,test,7,",",PUNCT
+87,test,8, which,PRON
+87,test,9, measures,VERB
+87,test,10, ,SPACE
+87,test,11,5,NUM
+87,test,12, cm,NOUN
+87,test,13, (,PUNCT
+87,test,14,2,NUM
+87,test,15,.,NUM
+87,test,16,0,NUM
+87,test,17, in,ADP
+87,test,18,),PUNCT
+87,test,19, in,ADP
+87,test,20, length,NOUN
+87,test,21,.,PUNCT
+88,test,0,ask,NOUN
+88,test,1,ow,NOUN
+88,test,2,ice,NOUN
+88,test,3, is,AUX
+88,test,4, a,DET
+88,test,5, village,NOUN
+88,test,6, in,ADP
+88,test,7, the,DET
+88,test,8, K,PROPN
+88,test,9,uy,PROPN
+88,test,10,avian,PROPN
+88,test,11,-P,PUNCT
+88,test,12,omer,PROPN
+88,test,13,anian,PROPN
+88,test,14, Vo,PROPN
+88,test,15,iv,PROPN
+88,test,16,odes,PROPN
+88,test,17,hip,PROPN
+88,test,18,",",PUNCT
+88,test,19, in,ADP
+88,test,20, north,NOUN
+88,test,21,-central,ADJ
+88,test,22, Poland,PROPN
+88,test,23,.,PUNCT
+89,test,0, to,ADP
+89,test,1, the,DET
+89,test,2, given,VERB
+89,test,3, paragraph,NOUN
+89,test,4,",",PUNCT
+89,test,5, Dr,PROPN
+89,test,6,ang,PROPN
+89,test,7,aj,PROPN
+89,test,8,ök,PROPN
+89,test,9,ull,PROPN
+89,test,10, is,AUX
+89,test,11, located,VERB
+89,test,12, southwest,NOUN
+89,test,13, of,ADP
+89,test,14, the,DET
+89,test,15, peninsula,NOUN
+89,test,16, Horn,PROPN
+89,test,17,strand,PROPN
+89,test,18,ir,PROPN
+89,test,19, in,ADP
+89,test,20, the,DET
+89,test,21, West,PROPN
+89,test,22,f,PROPN
+89,test,23,j,PROPN
+89,test,24,ords,PROPN
+89,test,25, region,NOUN
+89,test,26, of,ADP
+89,test,27, Iceland,PROPN
+89,test,28,.,PUNCT
+90,test,0,lot,NOUN
+90,test,1, is,AUX
+90,test,2, a,DET
+90,test,3, dark,ADJ
+90,test,4, blue,ADJ
+90,test,5,-colored,VERB
+90,test,6, wine,NOUN
+90,test,7, grape,NOUN
+90,test,8, variety,NOUN
+90,test,9,.,PUNCT
+91,test,0, her,ADJ
+91,test,1,mit,ADJ
+91,test,2, humming,PROPN
+91,test,3,bird,PROPN
+91,test,4, hawk,PROPN
+91,test,5,moth,PROPN
+91,test,6, was,AUX
+91,test,7, first,ADV
+91,test,8, described,VERB
+91,test,9, in,ADP
+91,test,10, the,DET
+91,test,11, ,SPACE
+91,test,12,19,ADJ
+91,test,13,th,ADJ
+91,test,14, century,NOUN
+91,test,15,",",PUNCT
+91,test,16, specifically,ADV
+91,test,17, in,ADP
+91,test,18, ,SPACE
+91,test,19,187,NUM
+91,test,20,5,NUM
+91,test,21,.,PUNCT
+92,test,0, architecture,NOUN
+92,test,1, in,ADP
+92,test,2, Mask,PROPN
+92,test,3,av,PROPN
+92,test,4,as,PROPN
+92,test,5, For,PROPN
+92,test,6,št,PROPN
+92,test,7,ate,PROPN
+92,test,8, reflects,VERB
+92,test,9, its,PRON
+92,test,10, history,NOUN
+92,test,11, as,ADP
+92,test,12, an,DET
+92,test,13, area,NOUN
+92,test,14, of,ADP
+92,test,15, Russian,PROPN
+92,test,16,",",PUNCT
+92,test,17, Belarus,PROPN
+92,test,18,ian,PROPN
+92,test,19,",",PUNCT
+92,test,20, and,CCONJ
+92,test,21, Jewish,ADJ
+92,test,22, migration,NOUN
+92,test,23,",",PUNCT
+92,test,24, with,ADP
+92,test,25, characteristic,ADJ
+92,test,26, wooden,ADJ
+92,test,27, homes,NOUN
+92,test,28,.,PUNCT
+93,test,0, to,ADP
+93,test,1, the,DET
+93,test,2, reference,NOUN
+93,test,3, text,NOUN
+93,test,4,",",PUNCT
+93,test,5, bull,NOUN
+93,test,6, sharks,NOUN
+93,test,7, can,AUX
+93,test,8, live,VERB
+93,test,9, in,ADP
+93,test,10, both,DET
+93,test,11, salt,NOUN
+93,test,12, and,CCONJ
+93,test,13, fresh,ADJ
+93,test,14, water,NOUN
+93,test,15, because,SCONJ
+93,test,16, they,PRON
+93,test,17, are,AUX
+93,test,18, e,ADJ
+93,test,19,ury,ADJ
+93,test,20,hal,ADJ
+93,test,21,ine,ADJ
+93,test,22,.,PUNCT
+94,test,0, I,PROPN
+94,test,1,ola,PROPN
+94,test,2,us,PROPN
+94,test,3, craw,NOUN
+94,test,4,sh,NOUN
+94,test,5,ayi,NOUN
+94,test,6, is,AUX
+94,test,7, a,DET
+94,test,8, butterfly,NOUN
+94,test,9,.,PUNCT
+95,test,0, to,ADP
+95,test,1, the,DET
+95,test,2, given,VERB
+95,test,3, paragraph,NOUN
+95,test,4,",",PUNCT
+95,test,5, the,DET
+95,test,6, lifecycle,NOUN
+95,test,7, of,ADP
+95,test,8, salmon,NOUN
+95,test,9, is,AUX
+95,test,10, as,SCONJ
+95,test,11, follows,VERB
+95,test,12,:\n\n,SPACE
+95,test,13,1,X
+95,test,14,.,PUNCT
+95,test,15, Hatch,VERB
+95,test,16, in,ADP
+95,test,17, the,DET
+95,test,18, gravel,NOUN
+95,test,19, beds,NOUN
+95,test,20, of,ADP
+95,test,21, shallow,ADJ
+95,test,22, fresh,ADJ
+95,test,23, water,NOUN
+95,test,24, streams,NOUN
+95,test,25,\n,SPACE
+95,test,26,2,NUM
+95,test,27,.,PUNCT
+95,test,28, M,PROPN
+95,test,29,igrate,PROPN
+95,test,30, to,ADP
+95,test,31, the,DET
+95,test,32, ocean,NOUN
+95,test,33, as,ADP
+95,test,34, adults,NOUN
+95,test,35,\n,SPACE
+95,test,36,3,X
+95,test,37,.,PUNCT
+95,test,38, Live,VERB
+95,test,39, like,ADP
+95,test,40, sea,NOUN
+95,test,41, fish,NOUN
+95,test,42,\n,SPACE
+95,test,43,4,NUM
+95,test,44,.,PUNCT
+95,test,45, Return,VERB
+95,test,46, to,ADP
+95,test,47, fresh,ADJ
+95,test,48, water,NOUN
+95,test,49, to,PART
+95,test,50, reproduce,VERB
+95,test,51,\n,SPACE
+95,test,52,5,NUM
+95,test,53,.,PUNCT
+95,test,54, Return,VERB
+95,test,55, to,ADP
+95,test,56, the,DET
+95,test,57, exact,ADJ
+95,test,58, spot,NOUN
+95,test,59, where,SCONJ
+95,test,60, they,PRON
+95,test,61, h,VERB
+95,test,62,atched,VERB
+95,test,63, to,PART
+95,test,64, spawn,VERB
+95,test,65, (,PUNCT
+95,test,66,with,ADP
+95,test,67, some,PRON
+95,test,68, str,VERB
+95,test,69,aying,VERB
+95,test,70, possible,ADJ
+95,test,71,),PUNCT
+96,test,0, British,ADJ
+96,test,1, Virgin,PROPN
+96,test,2, Islands,PROPN
+96,test,3, (,PUNCT
+96,test,4,B,PROPN
+96,test,5,VI,PROPN
+96,test,6,),PUNCT
+96,test,7, are,AUX
+96,test,8, located,VERB
+96,test,9, in,ADP
+96,test,10, the,DET
+96,test,11, Caribbean,PROPN
+96,test,12,",",PUNCT
+96,test,13, to,ADP
+96,test,14, the,DET
+96,test,15, east,NOUN
+96,test,16, of,ADP
+96,test,17, Puerto,PROPN
+96,test,18, Rico,PROPN
+96,test,19, and,CCONJ
+96,test,20, the,DET
+96,test,21, US,PROPN
+96,test,22, Virgin,PROPN
+96,test,23, Islands,PROPN
+96,test,24, and,CCONJ
+96,test,25, north,NOUN
+96,test,26,-west,NOUN
+96,test,27, of,ADP
+96,test,28, Ang,PROPN
+96,test,29,u,PROPN
+96,test,30,illa,PROPN
+96,test,31,.,PUNCT
+96,test,32, The,DET
+96,test,33, B,PROPN
+96,test,34,VI,PROPN
+96,test,35, consist,VERB
+96,test,36, of,ADP
+96,test,37, the,DET
+96,test,38, main,ADJ
+96,test,39, islands,NOUN
+96,test,40, of,ADP
+96,test,41, Tort,PROPN
+96,test,42,ola,PROPN
+96,test,43,",",PUNCT
+96,test,44, Virgin,PROPN
+96,test,45, G,PROPN
+96,test,46,orda,PROPN
+96,test,47,",",PUNCT
+96,test,48, An,PROPN
+96,test,49,eg,PROPN
+96,test,50,ada,PROPN
+96,test,51,",",PUNCT
+96,test,52, and,CCONJ
+96,test,53, J,PROPN
+96,test,54,ost,PROPN
+96,test,55, Van,PROPN
+96,test,56, Dy,PROPN
+96,test,57,ke,PROPN
+96,test,58,",",PUNCT
+96,test,59, along,ADP
+96,test,60, with,ADP
+96,test,61, more,ADJ
+96,test,62, than,ADP
+96,test,63, ,SPACE
+96,test,64,50,NUM
+96,test,65, other,ADJ
+96,test,66, smaller,ADJ
+96,test,67, islands,NOUN
+96,test,68, and,CCONJ
+96,test,69, c,NOUN
+96,test,70,ays,NOUN
+96,test,71,.,PUNCT
+97,test,0, to,ADP
+97,test,1, the,DET
+97,test,2, paragraph,NOUN
+97,test,3,",",PUNCT
+97,test,4, squat,ADJ
+97,test,5, lobster,NOUN
+97,test,6, fisheries,NOUN
+97,test,7, exist,VERB
+97,test,8, today,NOUN
+97,test,9, in,ADP
+97,test,10,:\n\n,SPACE
+97,test,11,*,PUNCT
+97,test,12, Chile,PROPN
+97,test,13, (,PUNCT
+97,test,14,main,ADV
+97,test,15,ly,ADV
+97,test,16, targeting,VERB
+97,test,17, P,PROPN
+97,test,18,.,PROPN
+97,test,19, mon,PROPN
+97,test,20,odon,PROPN
+97,test,21,)\n,PUNCT
+97,test,22,*,PUNCT
+97,test,23, El,PROPN
+97,test,24, Salvador,PROPN
+97,test,25, (,PUNCT
+97,test,26,main,ADV
+97,test,27,ly,ADV
+97,test,28, targeting,VERB
+97,test,29, P,PROPN
+97,test,30,.,PROPN
+97,test,31, mon,PROPN
+97,test,32,odon,PROPN
+97,test,33,)\n,PUNCT
+97,test,34,*,PUNCT
+97,test,35, Nicaragua,PROPN
+97,test,36,\n,SPACE
+97,test,37,*,PUNCT
+97,test,38, Panama,PROPN
+97,test,39,\n,SPACE
+97,test,40,*,PUNCT
+97,test,41, Latin,PROPN
+97,test,42, America,PROPN
+97,test,43, (,PUNCT
+97,test,44,commercial,ADJ
+97,test,45, exploitation,NOUN
+97,test,46, is,AUX
+97,test,47, restricted,VERB
+97,test,48, to,ADP
+97,test,49, this,DET
+97,test,50, region,NOUN
+97,test,51,)\n\n,SPACE
+97,test,52,Note,VERB
+97,test,53, that,SCONJ
+97,test,54, experimental,ADJ
+97,test,55, fisheries,NOUN
+97,test,56, have,AUX
+97,test,57, also,ADV
+97,test,58, occurred,VERB
+97,test,59, in,ADP
+97,test,60, Argentina,PROPN
+97,test,61, and,CCONJ
+97,test,62, Mexico,PROPN
+97,test,63,",",PUNCT
+97,test,64, but,CCONJ
+97,test,65, commercial,ADJ
+97,test,66, exploitation,NOUN
+97,test,67, is,AUX
+97,test,68, not,PART
+97,test,69, mentioned,VERB
+97,test,70, in,ADP
+97,test,71, these,DET
+97,test,72, countries,NOUN
+97,test,73,.,PUNCT
+98,test,0, to,ADP
+98,test,1, the,DET
+98,test,2, given,VERB
+98,test,3, paragraph,NOUN
+98,test,4,",",PUNCT
+98,test,5, approximately,ADV
+98,test,6, ,SPACE
+98,test,7,408,NUM
+98,test,8,",",NUM
+98,test,9,487,NUM
+98,test,10, people,NOUN
+98,test,11, live,VERB
+98,test,12, in,ADP
+98,test,13, Belize,PROPN
+98,test,14,",",PUNCT
+98,test,15, and,CCONJ
+98,test,16, it,PRON
+98,test,17, has,VERB
+98,test,18, the,DET
+98,test,19, lowest,ADJ
+98,test,20, population,NOUN
+98,test,21, density,NOUN
+98,test,22, in,ADP
+98,test,23, Central,PROPN
+98,test,24, America,PROPN
+98,test,25,.,PUNCT
+99,test,0, to,ADP
+99,test,1, the,DET
+99,test,2, provided,VERB
+99,test,3, text,NOUN
+99,test,4,",",PUNCT
+99,test,5, R,PROPN
+99,test,6,rab,PROPN
+99,test,7,os,PROPN
+99,test,8,ht,PROPN
+99,test,9,ë,PROPN
+99,test,10, is,AUX
+99,test,11, a,DET
+99,test,12, village,NOUN
+99,test,13, in,ADP
+99,test,14, north,ADJ
+99,test,15,western,ADJ
+99,test,16, Albania,PROPN
+99,test,17,",",PUNCT
+99,test,18, known,VERB
+99,test,19, for,ADP
+99,test,20, its,PRON
+99,test,21, patriotism,NOUN
+99,test,22, and,CCONJ
+99,test,23, preservation,NOUN
+99,test,24, of,ADP
+99,test,25, traditional,ADJ
+99,test,26, customs,NOUN
+99,test,27, and,CCONJ
+99,test,28, dress,NOUN
+99,test,29,.,PUNCT
+99,test,30, The,DET
+99,test,31, villagers,NOUN
+99,test,32, are,AUX
+99,test,33, also,ADV
+99,test,34, famous,ADJ
+99,test,35, for,ADP
+99,test,36, their,PRON
+99,test,37, production,NOUN
+99,test,38, of,ADP
+99,test,39, grape,NOUN
+99,test,40, varieties,NOUN
+99,test,41, and,CCONJ
+99,test,42, agriculture,NOUN
+99,test,43,.,PUNCT
+100,test,0, on,ADP
+100,test,1, the,DET
+100,test,2, provided,VERB
+100,test,3, content,NOUN
+100,test,4,",",PUNCT
+100,test,5, the,DET
+100,test,6, best,ADJ
+100,test,7, time,NOUN
+100,test,8, to,PART
+100,test,9, visit,VERB
+100,test,10, Wall,PROPN
+100,test,11,is,PROPN
+100,test,12, and,CCONJ
+100,test,13, Fut,PROPN
+100,test,14,una,PROPN
+100,test,15, is,AUX
+100,test,16, from,ADP
+100,test,17, May,PROPN
+100,test,18, to,ADP
+100,test,19, October,PROPN
+100,test,20,",",PUNCT
+100,test,21, which,PRON
+100,test,22, is,AUX
+100,test,23, the,DET
+100,test,24, cool,ADJ
+100,test,25,",",PUNCT
+100,test,26, dry,ADJ
+100,test,27, season,NOUN
+100,test,28, caused,VERB
+100,test,29, by,ADP
+100,test,30, the,DET
+100,test,31, southeast,ADJ
+100,test,32, trade,NOUN
+100,test,33, winds,NOUN
+100,test,34,.,PUNCT
