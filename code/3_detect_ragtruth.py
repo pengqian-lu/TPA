@@ -6,6 +6,7 @@ import argparse
 import sys
 import warnings
 import random
+import json
 import optuna
 import xgboost as xgb
 from tqdm.auto import tqdm
@@ -51,6 +52,13 @@ def set_seed(seed=42):
     random.seed(seed)
     np.random.seed(seed)
     os.environ['PYTHONHASHSEED'] = str(seed)
+
+
+def aggregate_member_probabilities(member_probabilities, threshold=0.5):
+    """Average ensemble probabilities and apply one fixed decision threshold."""
+    final_probabilities = np.mean(np.asarray(member_probabilities), axis=0)
+    final_predictions = (final_probabilities >= threshold).astype(int)
+    return final_predictions, final_probabilities
 
 # ==========================================
 # 2. Data Processing
@@ -99,14 +107,17 @@ def load_and_process_data(model_key, full_model_name):
 # ==========================================
 # 3. Optuna Optimization (Persistent)
 # ==========================================
-def run_optuna_search(X, y, model_short_name, n_trials=50):
+def run_optuna_search(X, y, study_key, n_trials=50):
     """
-    Runs Optuna search and saves to SQLite DB. 
-    If DB exists and has trials, it loads the best params directly.
+    Run an Optuna search and persist the database, trials and best parameters.
+
+    For Llama3-8B, ``study_key`` identifies one outer seed and fold. The
+    caller passes only that fold's outer-train rows, so outer-test labels
+    cannot enter hyperparameter selection.
     """
-    db_name = f"new_ragtruth_{model_short_name}_ultimate_opt.db"
+    db_name = f"ragtruth_{study_key}_opt.db"
     storage_url = f"sqlite:///{os.path.join(RESULT_DIR, db_name)}"
-    study_name = f"ragtruth_{model_short_name}_opt"
+    study_name = f"ragtruth_{study_key}_opt"
 
     print(f"\n🔍 [Optuna] Storage: {storage_url}")
     
@@ -151,6 +162,25 @@ def run_optuna_search(X, y, model_short_name, n_trials=50):
     else:
         print("   ⚡ Sufficient trials found. Loading best params.")
 
+    artifact_dir = os.path.join(RESULT_DIR, "optuna_artifacts", study_key)
+    os.makedirs(artifact_dir, exist_ok=True)
+    study.trials_dataframe().to_csv(os.path.join(artifact_dir, "trials.csv"), index=False)
+    with open(os.path.join(artifact_dir, "best_params.json"), "w") as handle:
+        json.dump(
+            {
+                "study_name": study_name,
+                "n_complete_trials": len(
+                    [trial for trial in study.trials if trial.state == optuna.trial.TrialState.COMPLETE]
+                ),
+                "best_value": study.best_value,
+                "best_params": study.best_params,
+            },
+            handle,
+            indent=2,
+            sort_keys=True,
+        )
+        handle.write("\n")
+
     print(f"   🏆 Best Params: {study.best_params}")
     return study.best_params
 
@@ -180,7 +210,7 @@ def train_standard_strategy(question_df, model_key, full_model_name):
     y_test = test_df['hallucination_label'].values
 
     # 1. Get best hyperparameters from the persistent Optuna study.
-    best_params = run_optuna_search(X_train, y_train, model_key)
+    best_params = run_optuna_search(X_train, y_train, f"{model_key}_standard")
 
     results = []
     seeds = [1, 2, 3, 4, 5] # Outer Seeds
@@ -217,21 +247,15 @@ def train_standard_strategy(question_df, model_key, full_model_name):
             member_preds.append(model.predict(X_test))
             member_probs.append(model.predict_proba(X_test)[:, 1])
 
-        # 4. Aggregate results (hard voting).
-        # Stacked predictions: shape (n_models, n_samples).
-        stacked_preds = np.array(member_preds)
-        stacked_probs = np.array(member_probs)
-
-        # Hard voting via mode; scipy.stats.mode returns (values, counts), keep values.
+        # 4. Retain the submitted Protocol-I aggregation rule.
+        stacked_preds = np.asarray(member_preds)
         hard_votes, _ = mode(stacked_preds, axis=0)
         final_preds = hard_votes.ravel() if hard_votes.ndim > 1 else hard_votes
-        
-        # AUC using Average Probability (Soft Voting for metric stability)
-        final_probs = np.mean(stacked_probs, axis=0)
+        final_probs = np.mean(np.asarray(member_probs), axis=0)
         
         metrics = {
             'f1': f1_score(y_test, final_preds),
-            'auc': roc_auc_score(y_test, final_probs), # Soft AUC
+            'auc': roc_auc_score(y_test, final_probs),
             'precision': precision_score(y_test, final_preds),
             'recall': recall_score(y_test, final_preds)
         }
@@ -249,9 +273,6 @@ def train_kfold_strategy(question_df, model_key, full_model_name):
     X_full = target_df[feat_cols].values
     y_full = target_df['hallucination_label'].values
 
-    # 1. Get best hyperparameters from the persistent Optuna study.
-    best_params = run_optuna_search(X_full, y_full, model_key)
-
     results = []
     seeds = [1, 2, 3, 4, 5] # Outer Seeds
 
@@ -265,8 +286,12 @@ def train_kfold_strategy(question_df, model_key, full_model_name):
         for fold_idx, (train_idx, test_idx) in enumerate(skf.split(X_full, y_full)):
             X_tr_fold, y_tr_fold = X_full[train_idx], y_full[train_idx]
             X_te_fold, y_te_fold = X_full[test_idx], y_full[test_idx]
-            
-            fold_member_preds = []
+
+            # Hyperparameters are selected independently inside outer-train.
+            # X_te_fold and y_te_fold are never passed to the Optuna objective.
+            study_key = f"{model_key}_strict_nested_seed{outer_seed}_fold{fold_idx:02d}"
+            best_params = run_optuna_search(X_tr_fold, y_tr_fold, study_key)
+
             fold_member_probs = []
             
             # Ensemble Loop inside Fold
@@ -291,16 +316,10 @@ def train_kfold_strategy(question_df, model_key, full_model_name):
                 
                 model.fit(X_tr, y_tr, eval_set=[(X_val, y_val)], verbose=False)
                 
-                fold_member_preds.append(model.predict(X_te_fold))
                 fold_member_probs.append(model.predict_proba(X_te_fold)[:, 1])
-            
-            # Aggregate for this Fold (Hard Voting)
-            stacked_preds = np.array(fold_member_preds)
-            stacked_probs = np.array(fold_member_probs)
-            
-            hard_votes, _ = mode(stacked_preds, axis=0)
-            final_fold_preds = hard_votes.ravel() if hard_votes.ndim > 1 else hard_votes
-            final_fold_probs = np.mean(stacked_probs, axis=0)
+
+            # Average member probabilities, then apply the fixed threshold.
+            final_fold_preds, final_fold_probs = aggregate_member_probabilities(fold_member_probs)
             
             all_preds.extend(final_fold_preds)
             all_probs.extend(final_fold_probs)
