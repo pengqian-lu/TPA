@@ -70,6 +70,18 @@ python 3_detect_ragtruth.py --model_name llama-2-7b-chat
 
 `model_name` options: `llama-2-7b-chat`, `llama-2-13b-chat`, `mistral-7B-instruct`, `llama-3-8b-instruct`.
 
+For Llama3-8B, the detector uses strict nested evaluation on the released
+447-example subset. Each of five outer seeds has 20 stratified folds. Every
+outer fold runs its own 50-trial Optuna search with 5-fold cross-validation
+using only outer-train rows. The outer-test rows are used only once for that
+fold's prediction. The five ensemble probabilities are averaged, and a 0.5
+threshold produces the binary predictions used for Recall and F1.
+
+Each Optuna study is persisted separately under `code/results/`. The matching
+trial table and selected hyperparameters are written to
+`code/results/optuna_artifacts/`, so a completed search can be audited or
+resumed without exposing outer-test labels to tuning.
+
 For Dolly (AC):
 
 ```bash
