@@ -159,7 +159,7 @@ code/qwen3_outputs/
 ## Citation
 
 ACL 2026 proceedings: 
-
+```bibtex
 @inproceedings{lu-etal-2026-tpa,
     title = "{TPA}: Next Token Probability Attribution for Detecting Hallucinations in {RAG}",
     author = "Lu, Pengqian  and
@@ -180,6 +180,7 @@ ACL 2026 proceedings:
     pages = "25273--25292",
     ISBN = "979-8-89176-390-6"
 }
+```
 
 arXiv preprint:
 
